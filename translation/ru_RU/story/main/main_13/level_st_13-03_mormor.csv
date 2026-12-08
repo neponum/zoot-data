@@ -1,5 +1,5 @@
 ID,Character,Original Text,Reference,Translation
-__translator__,,Translator,,nep0num
+__translator__,,Translator,,mormor
 __language__,,Language,en_US,ru_RU
 __episode__,,Episode ID,,main_13
 __chapter__,,Chapter Name,obt/main/level_st_13-03,灾厄积渐
@@ -30,7 +30,7 @@ char-23,维多利亚士兵A,维多利亚士兵A,Victorian Soldier A,Виктор
 char-24,维多利亚士兵B,维多利亚士兵B,Victorian Soldier B,Викторианский солдат Б
 char-25,风笛,风笛,Bagpipe,Бэгпайп
 char-26,受伤的士兵,受伤的士兵,Injured Soldier,Раненый солдат
-char-27,开斯特公爵,开斯特公爵,Duke of Caster,Герцог Кастер
+char-27,开斯特公爵,开斯特公爵,Duke of Caster,Герцогиня Кастер
 char-28,高多汀公爵,高多汀公爵,Duke of Gododdin,Герцог Гододин
 char-29,威灵顿公爵,威灵顿公爵,Duke of Wellington,Герцог Веллингтон
 char-30,可露希尔,可露希尔,Closure,Кложер
@@ -585,8 +585,8 @@ line-1363,高多汀公爵,我从小听着“帝国丧钟”的故事长大，没
 line-1365,高多汀公爵,唉，公爵们的军事同盟。放在以前，可是惊天动地的大事，可看看咱们，连个像样的会议都没有。,"*sigh* Forming a military alliance with other dukes used to be an earth-shaking affair, but look at us now; we can't even have a presentable meeting.","Эх, военный альянс герцогов. Раньше это было событием мирового масштаба, а теперь посмотрите на нас — мы даже нормального собрания не смогли провести."
 line-1367,开斯特公爵,......,......,...
 line-1369,高多汀公爵,听听他刚才的发言，他也成了一位不愿承认受挫、刚愎自用的老家伙。,"Judging from his words, he's become a stubborn old man unwilling to admit his setbacks.","Слышали, что он сказал? Он тоже превратился в упрямого старика, не желающего признавать поражения."
-line-1371,高多汀公爵,开斯特公爵，我对打仗一窍不通，可看老威灵顿的状态，我们恐怕不能完全信任他......,"Duke Caster, I know nothing about war, but looking at old Wellington's condition, I fear we won't be able to completely trust him...","Герцог Кейстер, я ничего не смыслю в войне, но, глядя на состояние старика Веллингтона, боюсь, мы не можем доверять ему целиком..."
-line-1373,高多汀公爵,开斯特公爵？,Caster?,Герцог Кейстер?
+line-1371,高多汀公爵,开斯特公爵，我对打仗一窍不通，可看老威灵顿的状态，我们恐怕不能完全信任他......,"Duke Caster, I know nothing about war, but looking at old Wellington's condition, I fear we won't be able to completely trust him...","Герцогиня Кастер, я ничего не смыслю в войне, но, глядя на состояние старика Веллингтона, боюсь, мы не можем доверять ему целиком..."
+line-1373,高多汀公爵,开斯特公爵？,Caster?,Герцогиня Кастер?
 line-1375,开斯特公爵,......是啊，信任。,Indeed... trust.,"...Да, доверие."
 line-1377,开斯特公爵,不，没事，我只是想起来了一些年轻时候的往事。,"No, it's nothing. I merely recalled some past events from my youth.","Нет, ничего, просто вспомнила кое-что из своей молодости."
 line-1379,开斯特公爵,老威灵顿......他在遮掩他的急躁，他的不安，甚至有点力不从心，他也确实上了年纪。,"Old Wellington... he conceals his impatience, his unease, and even his shortcomings. He <i>is</i> getting older as well.","Старый Веллингтон... он пытается скрыть свое нетерпение, беспокойство и даже некоторое бессилие, он действительно постарел."

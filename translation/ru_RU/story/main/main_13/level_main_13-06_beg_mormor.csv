@@ -1,5 +1,5 @@
 ID,Character,Original Text,Reference,Translation
-__translator__,,Translator,,nep0num
+__translator__,,Translator,,mormor
 __language__,,Language,en_US,ru_RU
 __episode__,,Episode ID,,main_13
 __chapter__,,Chapter Name,obt/main/level_main_13-06_beg,寻迹而行
@@ -13,7 +13,7 @@ char-6,？？？,？？？,???,???
 char-7,厄尔苏拉,厄尔苏拉,Ulšulah,Ульшула
 ,,,,
 line-17,,很荒唐，我们居然在这片战场上，这片拌满了骨殖、鲜血、烟尘与泥浆的战场上，追逐虚无的幻象。,"How absurd it is that we're chasing illusions on this battlefield full of bones, blood, smoke and mud.","Это абсурдно. Мы действительно гоняемся за пустыми призраками на этом поле боя, поле, пропитанном костями, кровью, дымом, пеплом и грязью."
-line-18,,\n那些幻象是我们唯一的线索。如巫妖所说，浮沉的历史碎片，就是它留下的辙痕。,"\nThe illusions are our only clue. Like the Lich said, the drifting fragments of history are the tracks it left behind.","Но эти призраки — наша единственная зацепка. Как сказал Лич, обрывки забытой истории — это лишь следы, оставленные им."
+line-18,,\n那些幻象是我们唯一的线索。如巫妖所说，浮沉的历史碎片，就是它留下的辙痕。,"\nThe illusions are our only clue. Like the Lich said, the drifting fragments of history are the tracks it left behind.","Но эти призраки — наша единственная зацепка. Как сказала Лич, обрывки забытой истории — это лишь следы, оставленные им."
 line-19,,\n我们穿行过一座座已经泯没的废墟，我们踏足了一段段无人铭记的崩塌。,"\nWe passed through many ruins, some long-forgotten, some never remembered to begin with.","Мы прошли сквозь руины, канувшие в Лету, и ступили туда, где когда-то рухнуло то, о чем никто не помнит."
 line-20,,\n这些景色很快就会消散，有不少次，我们只来得及抓到最后的一点残迹。,"\nSoon, these sights will be gone too. Many times we barely arrived in time to grasp the last traces.",Эти виды быстро исчезают; нередко нам удавалось схватиться лишь за последние остатки уходящих образов.
 line-24,,我们找到了十七座血魔的战争法阵。,We found seventeen Vampire War Arts Circles.,Мы нашли семнадцать боевых магических кругов Сангвиниаров.
@@ -95,10 +95,10 @@ line-199,W,觉得自己有好运的佣兵都死了。,A merc who thinks he's luc
 line-201,赫德雷,那么，W，作为万全准备中的一环，你留在这里接应我们。,"Which is why we need you to stay behind, W.","Тогда, W, как часть нашей подготовки — останься здесь и прикрой нас."
 line-202,赫德雷,这次我们的任务不是战斗，我们首先要弄清楚自己正在面对什么。,We're not here to fight. We need to figure out what we're facing.,"Наше задание не предполагает боя, сначала мы должны понять, с чем имеем дело."
 line-203,赫德雷,如果情况变坏，我们需要撤出，你就......,If things go south and we need to pull out...,"Если обстановка накалится и нам придется отступать, ты..."
-line-205,W,放心，我不会给你们留门的。,"Don't worry, I won't leave the way open for you.","Не волнуйся, я не оставлю вас за дверью."
-line-206,W,我会精心设计好引爆角度，等你们被血魔或者食腐者，或者干脆特雷西斯本人追到了洞口，眼见光明就在眼前，然后——,"I'll set up the explosives and wait until you're almost at the exit, Vampires and Nachzehrer hot on your tail, maybe Theresis himself, and just as you're about to see the light...","Я тщательно рассчитаю угол взрыва, и когда вас припрут к выходу Сангвиниары или Король падальщиков, или даже сам Терезис, и вы увидите свет в конце тоннеля — тогда..."
+line-205,W,放心，我不会给你们留门的。,"Don't worry, I won't leave the way open for you.","Не беспокойся, я не собираюсь расчищать тебе путь."
+line-206,W,我会精心设计好引爆角度，等你们被血魔或者食腐者，或者干脆特雷西斯本人追到了洞口，眼见光明就在眼前，然后——,"I'll set up the explosives and wait until you're almost at the exit, Vampires and Nachzehrer hot on your tail, maybe Theresis himself, and just as you're about to see the light...","Я тщательно рассчитаю угол взрыва, и когда вас припрут к выходу вампиры или падальщики, или даже сам Терезис, и вы увидите свет в конце тоннеля — тогда..."
 line-208,W,轰隆！,Boom!,Бабах!
-line-209,W,你就能变成你最爱的那些故事里的人物啦，赫德雷！,"You'll become the tragic hero right out of your favorite stories, Hoederer!","И ты станешь персонажем из тех самых историй, которые так любишь, Хедри!"
+line-209,W,你就能变成你最爱的那些故事里的人物啦，赫德雷！,"You'll become the tragic hero right out of your favorite stories, Hoederer!","И ты станешь персонажем из тех самых историй, которые так любишь, Хёдерер!"
 line-211,伊内丝,你一个人对付不了特蕾西娅，W。,"You can't handle Theresa on your own, W.","Ты одна не справишься с Терезой, W."
 line-213,W,......,......,...
 line-215,W,伊内丝。,Ines.,Инес.
@@ -140,22 +140,22 @@ line-301,寡言的萨卡兹劳工,你不会打仗。,You're not a warrior.,Ты 
 line-303,疲惫的萨卡兹劳工,不用你提醒！只是这里......实在太压抑了。,I don't need you to tell me! It's just that this place is so... oppressive.,Не тебе мне напоминать! Просто здесь... слишком гнетущая атмосфера.
 line-304,疲惫的萨卡兹劳工,我每天都能看到那些幻象，那些真真假假的东西。,"I see those illusions every day, the things you don't know whether they're real or not.","Я каждый день вижу эти призраки, всю эту дрянь, настоящую и вымышленную."
 line-305,疲惫的萨卡兹劳工,这里简直像是......一个漩涡，不停地冒出那些跨时空垃圾。,It's like a maelstrom that keeps spitting out trash from another dimension.,"Это место напоминает... воронку, из которой постоянно лезет всякий межпространственный мусор."
-line-306,疲惫的萨卡兹劳工,还好，厄尔苏拉是个好人，她不会动不动就找我们的麻烦，想尽办法在我们头上撒野。,Good thing Ulšulah is a decent woman who doesn't pick on us for no reason or abuse her authority.,"Хорошо, что Урсула — нормальная. Она не цепляется к нам по пустякам и не пытается самоутвердиться за наш счёт."
+line-306,疲惫的萨卡兹劳工,还好，厄尔苏拉是个好人，她不会动不动就找我们的麻烦，想尽办法在我们头上撒野。,Good thing Ulšulah is a decent woman who doesn't pick on us for no reason or abuse her authority.,"Хорошо, что Ульшула — нормальная. Она не цепляется к нам по пустякам и не пытается самоутвердиться за наш счёт."
 line-307,疲惫的萨卡兹劳工,听说，按照军事委员会的级别来看，她是最年轻的少校？,"Is she the youngest major ever, according to Military Commission ranks?","Слышал, по меркам Военного совета, она самый молодой майор?"
 line-309,寡言的萨卡兹劳工,她不是王庭的成员。她走不长。,She's not a member of the Royal Court. She won't go far.,Она не из королевского двора. Долго не протянет.
 line-311,疲惫的萨卡兹劳工,特蕾西娅殿下和摄政王也不是什么血统纯正的魔族佬。,Lady Theresa and the Regent aren't blue-blood devils either.,Тереза и Регент тоже не из чистокровных «демонов».
 line-312,疲惫的萨卡兹劳工,嘁，王庭，王庭又怎么样！卡兹戴尔是这些抱团取暖的大家长们争取来的吗？,Screw the Royal Court. Kazdel wasn't won by those old fossils huddling around in a circle.,"Пф, королевский двор, и что с того! Казделий что, этими сборищами «благородных» семейств был завоеван?"
 line-314,寡言的萨卡兹劳工,可他们都是最厉害的。,But they're the strongest.,Но они — самые сильные.
 line-316,疲惫的萨卡兹劳工,那是因为......,That's because...,"Это потому, что..."
-line-318,寡言的萨卡兹劳工,行了，时间快到了。,It's almost time.,Хватит. Скоро время.
+line-318,寡言的萨卡兹劳工,行了，时间快到了。,It's almost time.,Время почти пришло.
 line-319,寡言的萨卡兹劳工,去机器旁边等着，准备装货。,Go to the machine and prepare to load.,Иди к машине и жди погрузки.
 line-332,伊内丝,......你听到他们说的那个名字了吗？,Did you hear the name they said?,"...Ты слышал имя, которое они назвали?"
-line-334,赫德雷,厄尔苏拉。,Ulšulah.,Урсула.
+line-334,赫德雷,厄尔苏拉。,Ulšulah.,Ульшула.
 line-336,伊内丝,会不会......,Could it be...?,Может ли это быть...
 line-338,赫德雷,未必是我们想的那个人。普通萨卡兹的名字要不就只是个代号，要不就是从那些英雄故事里摘出来的。,It's not necessarily the one we're thinking of. Sarkaz names are often codenames or taken from legends.,"Не обязательно та, о ком мы думаем. Имена обычных Сарказов — либо кодовые, либо взяты из героических эпосов."
-line-339,赫德雷,窃取时间的厄尔苏拉，锁与钥匙的厄尔苏拉。这是个关于巨兽的萨卡兹传说，谁拿去用都不稀奇。,Ulšulah the Time-Stealer. Ulšulah of the Lock and Key. It's a Sarkaz legend about the Feranmut. Anyone could've drawn from it.,"Урсула, похитительница времени, Урсула — ключ и замок. Это легенда о колоссе, каждый второй берёт себе такое имя."
-line-341,赫德雷,......慢着。窃取时间的......厄尔苏拉？,Wait... Ulšulah the Time-Stealer?,...Постой. Похитительница времени... Урсула?
-line-343,伊内丝,“赫德雷”，那你的名字有什么说法？,"What's the origin of your name, 'Hoederer'?","«Хедри», а что насчет твоего имени?"
+line-339,赫德雷,窃取时间的厄尔苏拉，锁与钥匙的厄尔苏拉。这是个关于巨兽的萨卡兹传说，谁拿去用都不稀奇。,Ulšulah the Time-Stealer. Ulšulah of the Lock and Key. It's a Sarkaz legend about the Feranmut. Anyone could've drawn from it.,"Ульшула, похитительница времени, Ульшула — ключ и замок. Это легенда о колоссе, каждый второй берёт себе такое имя."
+line-341,赫德雷,......慢着。窃取时间的......厄尔苏拉？,Wait... Ulšulah the Time-Stealer?,...Постой. Похитительница времени... Ульшула?
+line-343,伊内丝,“赫德雷”，那你的名字有什么说法？,"What's the origin of your name, 'Hoederer'?",«Хёдерер»... А что насчёт твоего имени?
 line-345,赫德雷,没有。,Don't have one.,Ничего особенного.
 line-347,伊内丝,呵。,Hah.,Ха.
 line-355,赫德雷,是钟声。,Bells.,Звон колокола.
@@ -181,14 +181,14 @@ line-463,,\n它确实在这里游弋着，它还未死去。,\nIt still roams th
 line-480,伊内丝,这是......“运输船”？,This... this is the 'cargo ship'?,Это... «транспортный корабль»?
 line-481,伊内丝,这个大小......特雷西斯还藏着这种......,So big... how did Theresis...?,Такого размера... Терезис скрывал подобную...
 line-483,赫德雷,居然，真的是这样......？,It... it's really...,Неужели это правда...?
-line-484,赫德雷,窃取时间的......厄尔苏拉。,Ulšulah the Time-Stealer...,Похитительница времени... Урсула.
+line-484,赫德雷,窃取时间的......厄尔苏拉。,Ulšulah the Time-Stealer...,Похитительница времени... Ульшула.
 line-494,？？？,很巧合吧。,"What a coincidence, right?","Забавное совпадение, правда?"
-line-495,？？？,在厄尔苏拉的传说里，有一只能让人眼前万物减缓，从迷雾中窥探过去的巨兽，袭击了卡兹戴尔。,The legend of Ulšulah tells of Kazdel being attacked by a Feranmut that could slow the time of all things and peer into the past through the fog.,"В легендах об Урсуле говорится, что колосс, заставляющий всё замедляться и позволяющий заглянуть в прошлое сквозь туман, атаковал Казделий."
-line-496,？？？,最后，英雄厄尔苏拉穿过了无数的过去，打捞起了那些迷失在时空幻觉之中的同胞。,"Through so many pasts the hero Ulšulah journeyed, rescuing their kin lost in the mirage of time.","В конце концов, героиня Урсула прошла через множество воплощений прошлого и спасла своих сородичей, затерянных в пространственно-временных миражах."
+line-495,？？？,在厄尔苏拉的传说里，有一只能让人眼前万物减缓，从迷雾中窥探过去的巨兽，袭击了卡兹戴尔。,The legend of Ulšulah tells of Kazdel being attacked by a Feranmut that could slow the time of all things and peer into the past through the fog.,"В легендах об Ульшуле говорится, что колосс, заставляющий всё замедляться и позволяющий заглянуть в прошлое сквозь туман, атаковал Казделий."
+line-496,？？？,最后，英雄厄尔苏拉穿过了无数的过去，打捞起了那些迷失在时空幻觉之中的同胞。,"Through so many pasts the hero Ulšulah journeyed, rescuing their kin lost in the mirage of time.","В конце концов, героиня Ульшула прошла через множество воплощений прошлого и спасла своих сородичей, затерянных в пространственно-временных миражах."
 line-497,？？？,谁知道，随便取了这个名字的我，却有这么一天能真的目睹这个传说呢。,"Who knew that I, who took the name by happenstance, would one day witness the legend with my own eyes?","Кто бы мог подумать, что я, взявшая это имя от балды, однажды стану свидетельницей этой легенды."
 line-507,？？？,你的角磨得越来越像样了，伊内丝。我真会以为你是个彻头彻尾的萨卡兹。,"You've really ground those horns into shape, Ines. You could almost pass for a true blue Sarkaz.","Твои рога становятся всё более убедительными, Инес. Я бы и правда поверила, что ты Сарказ до мозга костей."
-line-510,赫德雷,厄尔苏拉。,Ulšulah.,Урсула.
-line-512,厄尔苏拉,赫德雷，你可忍心辜负曼弗雷德将军？,"Are you really going to betray General Manfred, Hoederer?","Хедри, как у тебя хватает духу разочаровывать генерала Манфреда?"
+line-510,赫德雷,厄尔苏拉。,Ulšulah.,Ульшула.
+line-512,厄尔苏拉,赫德雷，你可忍心辜负曼弗雷德将军？,"Are you really going to betray General Manfred, Hoederer?","Хёдерер, как у тебя хватает духу разочаровывать генерала Манфреда?"
 line-513,厄尔苏拉,听来那些小道消息的时候，我就知道你不会对伊内丝下手。可我工作的保密性质让我始终不能亲自去伦蒂尼姆看看你们。,"I knew you wouldn't kill Ines when I first heard the rumors, but the confidential nature of my work precluded a personal visit to Londinium to see you.","Услышав те слухи, я сразу поняла, что ты не тронешь Инес. Но из-за секретности моей работы я так и не смогла лично заглянуть в Лондиниум, чтобы навестить вас."
 line-515,伊内丝,哼，你不是疤痕商场钦点的下一代掌门人吗？可听上去，你早就是这里的骸骨司机了？,Aren't you supposed to be the handpicked successor to the Scar Market? Sounds like you're already the bone driver here.,"Хм, разве ты не назначенная преемница «Рынка шрамов»? А по виду — ты уже давно работаешь здесь перевозчиком костей?"
 line-516,伊内丝,能扮演传说里的英雄，让你这么积极卖命吗？,Is playing a hero of legend worth such loyalty and commitment?,"Так сильно хочешь отыграть роль героини из легенды, что готова так выкладываться?"

@@ -1,12 +1,12 @@
 ID,Character,Original Text,Reference,Translation
-__translator__,,Translator,,nep0num
+__translator__,,Translator,,mormor
 __language__,,Language,en_US,ru_RU
 __episode__,,Episode ID,,main_13
 __chapter__,,Chapter Name,obt/main/level_main_13-02_beg,不得暂歇
 ,,,,
 char-1,？？？,？？？,???,???
 char-2,戴菲恩,戴菲恩,Delphine,Дельфина
-char-3,温德米尔公爵,温德米尔公爵,Duke of Windermere,Герцог Уиндермир
+char-3,温德米尔公爵,温德米尔公爵,Duke of Windermere,Герцогиня Уиндермир
 char-4,推进之王,推进之王,Siege,Сидж
 char-5,因陀罗,因陀罗,Indra,Индра
 char-6,达格达,达格达,Dagda,Дагда
@@ -42,7 +42,7 @@ line-61,温德米尔公爵,这些来自后方的絮叨让你感到无聊吗？,A
 line-63,戴菲恩,不是的。我只是......还在想诺伯特区的事。,No... I'm just thinking about Norport Borough.,"Нет. Я просто... всё ещё думаю о том, что произошло в районе Норберт."
 line-65,温德米尔公爵,抱歉。我没有预料到伦蒂尼姆的形势会在那么短的时间里发展得如此之糟。,"Sorry, I didn't expect the situation in Londinium to deteriorate so much, so quickly.","Прости. Я не ожидала, что ситуация в Лондиниуме настолько быстро ухудшится."
 line-67,温德米尔公爵,我该早点安排你们全部撤离的。,I should have arranged for your evacuation sooner.,Мне следовало раньше организовать вашу полную эвакуацию.
-line-69,戴菲恩,伦蒂尼姆城内的所有大小事务，我们都做了分析报告，不过......我们没能带出来。,"We had compiled reports on everything that went on in Londinium, but we weren't able to bring them.","Мы подготовили аналитические отчёты обо всех делах внутри Лондиниума, но..."
+line-69,戴菲恩,伦蒂尼姆城内的所有大小事务，我们都做了分析报告，不过......我们没能带出来。,"We had compiled reports on everything that went on in Londinium, but we weren't able to bring them.","Мы подготовили аналитические отчёты обо всех делах внутри Лондиниума, но не смогли их взять с собой."
 line-71,戴菲恩,该道歉的是我们。,We should be the ones apologizing.,Это мы должны просить прощения.
 line-73,温德米尔公爵,没关系，那些大大小小的风波影响不了任何事情。,That's alright. A few little troubles don't mean much to the big picture.,"Всё в порядке, эти мелкие перипетии ни на что не повлияют."
 line-75,戴菲恩,也许那位开斯特公爵要对其中的大多数负责。,Perhaps the Duke of Caster should be held responsible for most of them.,"Возможно, герцогиня Кастер несёт ответственность за большинство из них."
@@ -60,7 +60,7 @@ line-97,温德米尔公爵,但那些工作未必需要你去做。你是我的�
 line-99,温德米尔公爵,我们和莱塔尼亚的对峙很能磨炼人，那些事务你需要熟悉，而我......也缺个能说说话的人。,Our standoff with Leithanien can be trying. You'll need to get used to those matters. Plus... I could use someone to talk to.,"Наше противостояние с Лейтанией — отличная школа жизни. Тебе нужно освоиться с этими делами, а мне... мне тоже не помешал бы человек, с которым можно поговорить."
 line-101,戴菲恩,我当时觉得，我能做得更好。,I thought I could do better.,"Тогда мне казалось, что я могу сделать больше."
 line-103,戴菲恩,......抱歉。,...Sorry.,...Прости.
-line-105,温德米尔公爵,一位“温德米尔公爵”可能需要操心一大把事情，让自己变得和钢铁一般坚硬。,"There are many things that a Duke of Windermere must worry about, for which she needs nerves of steel.","«Герцогине Виндермир» приходится беспокоиться о множестве вещей, становясь твёрдой, как сталь."
+line-105,温德米尔公爵,一位“温德米尔公爵”可能需要操心一大把事情，让自己变得和钢铁一般坚硬。,"There are many things that a Duke of Windermere must worry about, for which she needs nerves of steel.","«Герцогине Уиндермир» приходится беспокоиться о множестве вещей, становясь твёрдой, как сталь."
 line-107,温德米尔公爵,但你还不需要承担，起码现在还不需要。,But that's not your burden. Not yet.,"Но тебе пока не нужно нести это бремя. По крайней мере, сейчас."
 line-109,温德米尔公爵,在妈妈还没老得走不动路之前，你都可以依赖我。,"You can rely on your mother, at least until she's too old to walk.","Пока твоя мать ещё не слишком стара, чтобы передвигаться, ты можешь полагаться на меня."
 line-111,戴菲恩,好的......谢谢您，妈妈。,"I understand... thank you, mother.","Хорошо... спасибо тебе, мама."
@@ -112,13 +112,13 @@ line-222,摩根,一会儿我再去陪陪他们，那几位上了年纪的老人�
 line-224,推进之王,我也和你们一起。,I'll stay with you.,Я пойду с вами.
 line-230,戴菲恩,久等了，我刚和军需官沟通过了。,Sorry to keep you waiting. I talked to the quartermaster.,"Прошу прощения за ожидание, я только что переговорила с интендантом."
 line-232,戴菲恩,一些食物会被送到最需要的人手上......这已经是我能做到的极限了。,Some food will make it to those who need it most... that's the best I can do.,"Часть еды будет доставлена тем, кто нуждается больше всего... это предел того, что я могу сделать."
-line-234,推进之王,......感谢，戴菲恩，还有温德米尔公爵。,"Thank you, Delphine, and thanks to Duke Windermere.","...Спасибо, Дельфина. И спасибо герцогине Виндермир."
+line-234,推进之王,......感谢，戴菲恩，还有温德米尔公爵。,"Thank you, Delphine, and thanks to Duke Windermere.","...Спасибо, Дельфина. И спасибо герцогине Уиндермир."
 line-236,戴菲恩,出于私心，我希望妈妈是真心想帮助这些可怜人，但......,"Part of me hopes that Mother really wants to help these poor people out of the kindness of her heart, but...","По правде говоря, я надеюсь, что мама искренне хочет помочь этим несчастным людям, но..."
 line-238,推进之王,我知道，是因为我，或者说我的身份。,"I know. It's because of me, or should I say, because of who I am.","Я знаю, это из-за меня. Или, точнее, из-за моей личности."
 line-240,推进之王,不过，只要能帮上和我们一起逃出来的人就好。,"It's fine, as long as it helps the people who fled with us.","Впрочем, главное, чтобы это помогло людям, которые сбежали вместе с нами."
 line-242,戴菲恩,你适应得很快，维娜小姐。,"You've adapted quickly, Vina.","Ты быстро адаптируешься, мисс Вина."
 line-244,推进之王,现在已经不是我们能随意而为的时候了，戴菲恩。,"The time when we could do as we pleased has passed, Delphine.","Сейчас уже не то время, когда мы могли позволить себе действовать по прихоти, Дельфина."
-line-246,推进之王,船上还有很多人得依靠我。无论是维娜还是推进之王，都对他们......负有责任。,"Many souls on this ship are counting on me. I have a responsibility to them, both as Vina and as the Siege.","На корабле ещё много тех, кто полагается на меня. И Вина, и Сидж... они несут за них ответственность."
+line-246,推进之王,船上还有很多人得依靠我。无论是维娜还是推进之王，都对他们......负有责任。,"Many souls on this ship are counting on me. I have a responsibility to them, both as Vina and as the Siege.","На корабле ещё много тех, кто полагается на меня. Я несу ответственность за них — и как Вина, и как Сидж."
 line-250,,周围有人看向我们。我能感觉到，维娜始终很忙。,Lots of people are looking at us. I can tell Vina is busy.,"Окружающие смотрят на нас. Я чувствую, что Вина всегда занята."
 line-252,,母亲的这艘船在维多利亚的所有在编战舰中也算得上庞然大物。只是，它一开始就不是为撤离平民设计的，更何况，是那么多的平民。,"Mother's ship is one of the biggest of the Victorian ships-of-the-line, but it was never designed to evacuate civilians. Certainly not this many.","Корабль моей матери — настоящий гигант среди всех действующих военных кораблей Виктории. Однако изначально он не был спроектирован для эвакуации гражданских лиц, тем более в таком количестве."
 line-253,,\n诺伯特区的人们只能挤在这些原本用于储存弹药和武器的舱段里，勉强为自己找一块还算干净的地方坐下。,"\nThe people of Norport are squeezed into holds meant to store ammunition and weapons, trying their best to find a clean place to sit down.","Жители района Норберт вынуждены ютиться в отсеках, изначально предназначенных для хранения боеприпасов и оружия, стараясь найти хоть немного чистое место, чтобы присесть."
@@ -135,15 +135,15 @@ line-272,戴菲恩,而维多利亚，不，整个泰拉已经太久没有面对�
 line-274,戴菲恩,他们的巫术会形成什么样的连锁反应？他们的手段当真有资料里贬损的那么落后原始？,What chain reaction will their witchcraft produce? Are they really as primitive and backwards as the records say?,"Какую цепную реакцию вызовет их колдовство? Действительно ли их методы столь примитивны, как об этом говорится в отчётах?"
 line-276,戴菲恩,在我们看不见的地方，各个分支的萨卡兹们联结成了一股怎样的力量？他们为何站在一起？,"What force have the various Sarkaz branches come together to form, where we can't see them? Why do they stand together?","Какую силу сформировали различные кланы сарказов там, где мы их не видим? Почему они объединились?"
 line-278,推进之王,......,......,...
-line-280,戴菲恩,但是也不用太担心。妈......温德米尔公爵会与威灵顿公爵联席指挥这场战争。,"No need to worry too much, though. Mother... Duke Windermere and Duke Wellington will conduct this war together.",Но не стоит слишком беспокоиться. Мам... герцогиня Виндермир будет командовать этой войной совместно с герцогом Веллингтоном.
+line-280,戴菲恩,但是也不用太担心。妈......温德米尔公爵会与威灵顿公爵联席指挥这场战争。,"No need to worry too much, though. Mother... Duke Windermere and Duke Wellington will conduct this war together.",Но не стоит слишком беспокоиться. Мам... герцогиня Уиндермир будет командовать этой войной совместно с герцогом Веллингтоном.
 line-282,戴菲恩,开斯特公爵也已经明确表了态，僵持不会持续太久。,The Duke of Caster has also publicly declared her allegiance. The stalemate will not last long.,"Герцогиня Кастер также выразила свою позицию, тупиковая ситуация не продлится долго."
 line-284,戴菲恩,等我们返回“加拉瓦铁盾”后，物资补给和前线支援都会——,"Once we return to Irnclad Galavae, both supplies and support will—","Как только мы вернёмся на «Железный щит», снабжение и подкрепления на передовую будут—"
 line-292,摩根,唔哦！怎么了？,Whoa! What was that?,Ух! Что это было?
 line-294,戴菲恩,看来我们在穿越一片峡谷......这是个好讯号。我们就快离开战场了。,Looks like we're passing through a canyon... a good thing. It means we're about to leave the battlefield.,"Похоже, мы проходим через каньон... это хороший знак. Мы скоро покинем поле боя."
 line-298,,峡谷。,A canyon.,Каньон.
 line-299,,\n不安的感觉在加剧。,\nI feel even less at ease.,Чувство тревоги усиливается.
-line-300,,\n我知道妈妈的自信源自何处。温德米尔引以为豪的剑卫们正驻扎在这艘军舰上。,"\nI know where mother's confidence comes from. This ship is defended by Windermere's pride, her Swordguards.","Я знаю, откуда проистекает уверенность матери. Мечники Виндермир, которыми она так гордится, размещены прямо на этом корабле."
-line-301,,\n如果萨卡兹们误以为这是温德米尔公爵的一次冒进之举，迎接他们的只会是从四皇之战开始砥砺至今的锋刃。,"\nIf the Sarkaz think this merely a reckless act by the Duke of Windermere, they will find themselves on the receiving end of blades that have been honed since the War of the Four Emperors.","Если сарказы ошибочно примут это за опрометчивый шаг герцогини Виндермир, их встретят клинки, закалённые ещё со времён Войны четырёх императоров."
+line-300,,\n我知道妈妈的自信源自何处。温德米尔引以为豪的剑卫们正驻扎在这艘军舰上。,"\nI know where mother's confidence comes from. This ship is defended by Windermere's pride, her Swordguards.","Я знаю, откуда проистекает уверенность матери. Мечники Уиндермир, которыми она так гордится, размещены прямо на этом корабле."
+line-301,,\n如果萨卡兹们误以为这是温德米尔公爵的一次冒进之举，迎接他们的只会是从四皇之战开始砥砺至今的锋刃。,"\nIf the Sarkaz think this merely a reckless act by the Duke of Windermere, they will find themselves on the receiving end of blades that have been honed since the War of the Four Emperors.","Если сарказы ошибочно примут это за опрометчивый шаг герцогини Уиндермир, их встретят клинки, закалённые ещё со времён Войны четырёх императоров."
 line-303,,但是......我们真的有那么理解萨卡兹吗？,But do we truly know the Sarkaz?,Но... действительно ли мы понимаем сарказов?
 line-307,达格达,......推进之王，军舰是不是在减速？,"Is the ship slowing down, Siege?","...Сидж, корабль сбавляет ход?"
 line-309,推进之王,没错。而且外面的天气......等等，现在是几点？,"I think so. And the weather outside... say, what time is it?","Верно. И погода снаружи... погоди, который сейчас час?"
@@ -207,7 +207,7 @@ line-604,戴菲恩,抱歉，谢谢。,"Sorry, thanks.","Прости, спаси
 line-606,戴菲恩,他们人数不多，我们能够压制，再退一道门就是安全舱，先让平民前往那里——,There aren't many of them. We can pin them down. The reinforced compartment is one bulkhead away. Get the civilians there—,"Их немного, мы можем подавить их, за следующей дверью безопасный отсек, сперва отправим туда гражданских—"
 line-608,推进之王,不，你有更重要的事去做。,"No, there's something more important that you must do.","Нет, у тебя есть дела поважнее."
 line-610,推进之王,那些人是跟着我撤下来的，我承诺过保证他们的安全。,Those people came with me. I promised to protect them.,"Эти люди последовали за мной при отступлении, я обещала обеспечить их безопасность."
-line-612,推进之王,温德米尔公爵极有可能还不知道下面......糟糕的情况。,Duke Windermere likely doesn't know how bad things are below.,"Герцогиня Виндермир, скорее всего, до сих пор не знает, какая... ужасная ситуация внизу."
+line-612,推进之王,温德米尔公爵极有可能还不知道下面......糟糕的情况。,Duke Windermere likely doesn't know how bad things are below.,"Герцогиня Уиндермир, скорее всего, до сих пор не знает, какая... ужасная ситуация внизу."
 line-614,推进之王,去告诉她这里的事，我会撑到你们的援军过来。,Go and inform her. I'll hold out until your reinforcements arrive.,"Иди и сообщи ей о том, что происходит здесь, а я продержусь до прихода ваших подкреплений."
 line-616,戴菲恩,可是我——,But I—,Но я—
 line-618,推进之王,你们有完备的军事指挥体系，我们没办法短时间融入到你们的战斗序列中，这样的任务更适合我们。,This suits us better. You have a formal command structure. There's no way to integrate us quickly.,"У вас отлаженная военная система управления, мы не сможем в короткие сроки влиться в ваши боевые порядки, эта задача лучше подходит нам."
@@ -237,7 +237,7 @@ line-689,,\n我看到了另一双眼睛，近在咫尺。,\nI see another pair o
 line-690,,\n眼眶中，红色在流淌。,\nRed flows from their sockets.,В глазницах струится красный свет.
 line-694,维多利亚军官,戴菲恩......不要往前走了。,Delphine... go no further...,Дельфина... не ходи дальше.
 line-696,戴菲恩,你受伤了，你——,You're hurt—,"Ты ранена, ты..."
-line-698,维多利亚军官,你会碍事。我也会。,You'll only be in the way. Same for me.,Я буду тебе мешать. Как и она.
+line-698,维多利亚军官,你会碍事。我也会。,You'll only be in the way. Same for me.,"Ты будешь только путаться под ногами, как и я."
 line-699,维多利亚军官,在这......诡异的玩意把我吞噬之前，你要杀死我。,"Kill me, before whatever this is consumes me.","Убей меня, пока эта... странная штука не поглотила меня."
 line-700,维多利亚军官,剑卫们，会和公爵阁下，杀死那只萨卡兹。,The Swordguards and Her Grace will kill the Sarkaz.,Мечники и герцогиня убьют этого сарказа.
 line-701,维多利亚军官,戴菲恩......你不能冒险......你不能......,"Do not put yourself in danger, Delphine... no...",Дельфина... ты не должна рисковать... не должна...
@@ -279,10 +279,10 @@ line-798,温德米尔公爵,与预期一致。,As expected.,Всё соглас�
 line-800,温德米尔公爵,只是，居然是萨卡兹的君王亲自来访......哼，也行。,"For a sovereign of the Sarkaz to pay a personal visit, though... all well and good, I suppose.","Впрочем, то, что Лорд сарказов пожаловал лично... Хм, что ж, пусть так."
 line-802,剑卫,下面的情况并不乐观，军官们正在组织防守。,The battle below is not going well. The officers are organizing the defense.,"Ситуация внизу не из лучших, офицеры организуют оборону."
 line-804,温德米尔公爵,不必在意，我们的威胁，只有他。,No matter. This one is our only threat.,Не бери в голову. Наша единственная угроза — он.
-line-809,,妈妈......温德米尔公爵把军剑指向了来犯的萨卡兹首领。,Mother... the Duke of Windermere points her sword towards the invading Sarkaz leader.,Мама... Герцогиня Уиндем направила свой меч на предводителя сарказов.
+line-809,,妈妈......温德米尔公爵把军剑指向了来犯的萨卡兹首领。,Mother... the Duke of Windermere points her sword towards the invading Sarkaz leader.,Мама... Герцогиня Уиндермир направила свой меч на предводителя сарказов.
 line-810,,\n我看不清她的表情。但我知道，那不是我熟悉的母亲。,"\nI cannot see the expression on her face, but I know that is not the mother I know so well.","Я не вижу её лица. Но я знаю, что это уже не та мама, которую я знала."
 line-811,,\n刚才那位战士说得对，我只会是累赘。,\nThe soldier was right. I would only be in the way.,Тот воин был прав — от меня здесь будет лишь обуза.
-line-815,温德米尔公爵,我早就受够了莱塔尼亚的高塔艺术。,I've long had enough of Leithanian Spire Arts.,Мне уже давно опостылело это высотное искусство Лейтании.
+line-815,温德米尔公爵,我早就受够了莱塔尼亚的高塔艺术。,I've long had enough of Leithanian Spire Arts.,Мне уже давно опостылело это лейтанийское Искусство Шпиля.
 line-817,温德米尔公爵,不知道血魔的脊骨会是什么形状？,I wonder what the spine of a Vampire looks like.,"Интересно, какой формы окажется позвоночник Кровавого Лорда?"
 line-826,血魔大君,哼嗯。,Hmmm.,Хм-м.
 line-828,血魔大君,你是个强大的维多利亚人，你很坚强，你觉得你不会退缩。,You're a strong Victorian. You don't think you'll shirk back.,"Ты могущественная викторианка, ты сильна духом и веришь, что не отступишь."
@@ -301,12 +301,12 @@ line-872,温德米尔公爵,......,......,...
 line-874,温德米尔公爵,集中于眼前的任务，卫士们。,"Focus on the mission at hand, soldiers.","Сосредоточьтесь на текущей задаче, стражи."
 line-876,温德米尔公爵,摆好架势。,Ready.,Принять боевую стойку.
 line-880,剑卫,明白。,Roger.,Так точно.
-line-883,温德米尔公爵,你们的使命是杀死温德米尔的敌人，而不是保护温德米尔的性命。,"Your duty is to kill the enemies of Windermere, not protect the life of Windermere.","Ваш долг — убивать врагов Уиндем, а не защищать жизнь самой Уиндем."
+line-883,温德米尔公爵,你们的使命是杀死温德米尔的敌人，而不是保护温德米尔的性命。,"Your duty is to kill the enemies of Windermere, not protect the life of Windermere.","Ваш долг — убивать врагов Уиндермир, а не защищать жизнь самой Уиндермир."
 line-885,温德米尔公爵,切实地削弱萨卡兹的力量，维多利亚会夺回自己的财产。,Do all you can to weaken the Sarkaz. Victoria will take back what is hers.,"Ослабьте силы сарказов, и Виктория вернет своё имущество."
 line-915,,血魔的动作迟滞了几分。,The Vampire's movement starts to slow.,Движения Кровавого Лорда замедлились.
 line-916,,\n不，是剑卫们的动作太快了。,"\nNo, the Swordguards are too fast.","Нет, это мечники слишком быстры."
 line-931,,我经受过专业的军事训练，我并不是毫无准备地留在伦蒂尼姆。,I've received formal military training. I did not go to Londinium unprepared.,"Я прошла профессиональную военную подготовку, я не осталась в Лондиниуме без подготовки."
-line-932,,\n但此刻，我忽然意识到“温德米尔公爵”几个字的分量。,"\nBut here and now, I realize the weight of the words 'Duke of Windermere'.",Но в этот миг я внезапно осознала вес самого титула «Герцогиня Уиндем».
+line-932,,\n但此刻，我忽然意识到“温德米尔公爵”几个字的分量。,"\nBut here and now, I realize the weight of the words 'Duke of Windermere'.",Но в этот миг я внезапно осознала вес самого титула «Герцогиня Уиндермир».
 line-933,,\n这位母亲从没让她的女儿观摩过她真正熟悉的战场。,\nMy mother never let her daughter see the kinds of battlefields that she knew.,"Эта мать никогда не позволяла своей дочери наблюдать за полем боя, которое она знает по-настоящему."
 line-937,血魔大君,唔。,Hm.,Хм.
 line-939,血魔大君,你确实有一些本事......嗯。当然，你是维多利亚的公爵。,"Not bad, not bad... you aren't a duke of Victoria for nothing.","У тебя и правда есть талант... хм. Конечно, ты ведь герцогиня Виктории."
@@ -314,7 +314,7 @@ line-941,血魔大君,你吃过多少萨卡兹？,How many Sarkaz have you eaten
 line-943,温德米尔公爵,我没有这么恶心的癖好。,I don't have any such disgusting habits.,У меня нет таких отвратительных пристрастий.
 line-945,血魔大君,不。,No.,Нет.
 line-947,血魔大君,你和你的祖先们叱咤战场，从卡西米尔到莱塔尼亚。,"You and your ancestors reveled in war, from Kazimierz to Leithanien.",Ты и твои предки неслись по полям сражений от Казимежа до Лейтании.
-line-949,血魔大君,温德米尔公爵曾领有一支萨卡兹军队。在那场险些波及整片大地的战争中，四国战争......,"A Duke of Windermere once had an army of Sarkaz. In the War of the Four Nations, which engulfed most of the land...","Герцоги Уиндем когда-то вели за собой армию сарказов. В той войне, что едва не охватила весь материк, в Четырёхсторонней войне..."
+line-949,血魔大君,温德米尔公爵曾领有一支萨卡兹军队。在那场险些波及整片大地的战争中，四国战争......,"A Duke of Windermere once had an army of Sarkaz. In the War of the Four Nations, which engulfed most of the land...","Герцоги Уиндермир когда-то вели за собой армию сарказов. В той войне, что едва не охватила весь материк, в Четырёхсторонней войне..."
 line-951,血魔大君,你......或是你的祖先，是怎么使用他们的？,How did you or your ancestor use them?,"Ты... или твои предки, как вы ими распоряжались?"
 line-953,温德米尔公爵,......,......,...
 line-955,血魔大君,设计好的伎俩，偷窃来的巫术，也是食腐者热爱的把戏。,"Parlor tricks, the theft of witchcraft, a favorite of the Nachzehrer.","Продуманные уловки, украденное колдовство — это тоже любимые трюки Пожирателей."
@@ -362,7 +362,7 @@ line-1067,戴菲恩,妈妈！,Mother!,Мама!
 line-1069,温德米尔公爵,戴菲恩？！退下——,Delphine?! Stay back—,Дельфина?! Назад —
 line-1071,戴菲恩,他是假的！,That one's fake!,Он ненастоящий!
 line-1082,,剑卫们的剑刺进了血魔的身体。,The Swordguards' weapons impale the Vampire.,Мечи стражей пронзили тело Кровавого Лорда.
-line-1083,,\n紧接着，法术的光芒灌入了萨卡兹扭曲的面庞。那是温德米尔的剑卫们世代受训的法术。朴实，但残暴。,"\nThe light of Arts penetrate the Sarkaz's twisted visage. The Arts of the Swordguards of Windermere, passed down from generation to generation, are simple, but brutally effective.","Следом за этим в искаженное лицо сарказов хлынул свет заклинаний. Это те самые искусства, которым обучаются стражи Уиндем из поколения в поколение. Простые, но жестокие."
+line-1083,,\n紧接着，法术的光芒灌入了萨卡兹扭曲的面庞。那是温德米尔的剑卫们世代受训的法术。朴实，但残暴。,"\nThe light of Arts penetrate the Sarkaz's twisted visage. The Arts of the Swordguards of Windermere, passed down from generation to generation, are simple, but brutally effective.","Следом за этим в искаженное лицо сарказов хлынул свет заклинаний. Это те самые искусства, которым обучаются стражи Уиндермир из поколения в поколение. Простые, но жестокие."
 line-1085,,妈妈很快把视线移回了目标。,Mother quickly sets her sights back on the target.,Мама быстро перевела взгляд обратно на цель.
 line-1086,,\n我拔出了短剑。,\nI draw my sword.,Я выхватила короткий меч.
 line-1087,,\n剑卫们没有听见我的呼喊，但是母亲做好了准备。,"\nThe Swordguards do not hear my cry, but Mother is ready.","Мечники не услышали моего крика, но мать была готова."
@@ -433,7 +433,7 @@ line-1296,推进之王,下面的敌人攻势已经被你们的部队限制，我
 line-1298,推进之王,坏消息，我们在下面发现了变形者的踪迹。,The bad news is that we found traces of the Damazti down there.,"Плохие новости, мы обнаружили внизу следы Оборотня."
 line-1300,戴菲恩,我们已经知道了，血魔大君正在和变形者交替进攻。,We know. The Sanguinarch and Damazti are attacking together.,"Мы уже знаем, Кровавый Лорд и Оборотень атакуют по очереди."
 line-1302,戴菲恩,不，等等......,"No, wait...","Нет, погоди..."
-line-1305,,刚才那一击，不是变形者的佯攻，那是真真切切，来自于血魔的巫术。,That attack was not a Damazti feint. It was true blue vampiric witchcraft.,"Тот удар минуту назад был не отвлекающим маневром Оборотня, это было настоящее, подлинное колдовство Кровавого Лорда."
+line-1305,,刚才那一击，不是变形者的佯攻，那是真真切切，来自于血魔的巫术。,That attack was not a Damazti feint. It was true blue vampiric witchcraft.,"Та атака не была отвлекающим маневром Оборотня. Это было настоящее, подлинное колдовство Кровавого Лорда."
 line-1306,,\n如果那位王庭之主打算杀了我，我一定已经成了一具尸体。,"\nIf the King of the Sarkaz Court had intended to kill me, there is no reason I should still be alive.","Если бы владыка Двора захотел меня убить, я бы уже была трупом."
 line-1307,,\n我抵挡住了，这绝不是因为我的强大。,\nIt was not my own strength that allowed me to resist.,Я выстояла — и это вовсе не благодаря моей силе.
 line-1308,,\n这只能说明，他本身就另有所图。,\nHe had other plans. There's no doubt about that.,Это означает лишь одно: у него есть совсем другие цели.
@@ -452,11 +452,11 @@ line-1346,赦罪师直属卫兵,（萨卡兹语）无法自如行动的人，听
 line-1348,推进之王,你们——,You—,Вы —
 line-1364,,不可能。,Impossible.,Невозможно.
 line-1365,,\n就算被假血魔消耗了体力，剑卫们和妈妈绝不可能这么轻易被打倒。,"\nEven if the fight against the fake Vampire had taken its toll, Mother and her Swordguards could not have fallen so easily.","Даже если их вымотал ложный Кровавый Лорд, стражи и мама ну никак не могли быть повержены так легко."
-line-1366,,\n我听过那些传说，毁灭高塔的光之利刃，刺穿岩壁的温德米尔，维多利亚最锋锐的两把剑刃之一。,"\nI know the legends of Windermere's sword which no wall could stop, the blade of light that struck down the spires, one of Victoria's two sharpest swords.","Я слышала те легенды: световое лезвие, рушащее башни, Уиндем, пронзающая скалы, — одно из двух острейших клинков Виктории."
+line-1366,,\n我听过那些传说，毁灭高塔的光之利刃，刺穿岩壁的温德米尔，维多利亚最锋锐的两把剑刃之一。,"\nI know the legends of Windermere's sword which no wall could stop, the blade of light that struck down the spires, one of Victoria's two sharpest swords.","Я слышала те легенды: световое лезвие, рушащее башни, Уиндермир, пронзающая скалы, — одно из двух острейших клинков Виктории."
 line-1367,,\n我从小听到大。,\nI grew up listening to them.,Я слышала об этом с детства.
 line-1369,,为什么？怎么会？,Why? How?,Почему? Как так?
 line-1371,,我一头扎进了那片血雾，只能听见自己的心跳在加速。,"I charge into the fog of blood, hearing only my accelerating heartbeat.","Я нырнула в этот кровавый туман, слыша лишь ускоряющееся сердцебиение."
-line-1372,,\n终于，我看见了人影。,"\nFinally, I spy a figure.","Наконец, я увидела тени."
+line-1372,,\n终于，我看见了人影。,"\nFinally, I spy a figure.","Наконец, я увидела силуэт."
 line-1388,温德米尔公爵,......呃。,Ugh...,...угх.
 line-1390,变形者集群,......你的双臂已经失去知觉，你的护卫们也溃不成军。,You have lost all sensation in your arms. Your guards are routed.,"...Твои руки потеряли чувствительность, а твоя охрана разбита."
 line-1392,变形者集群,你现在，正怀抱着什么形状的情感？,How do you feel now?,Какое чувство ты сейчас бережешь в своем сердце?
@@ -465,7 +465,7 @@ line-1396,温德米尔公爵,......哈啊......哈啊......,Argh... ugh...,...Х
 line-1398,温德米尔公爵,萨卡兹......,Sarkaz...,Сарказ...
 line-1400,变形者集群,他抓住了你。,He caught you.,Он схватил тебя.
 line-1402,变形者集群,一瞬间的破绽，一瞬间的自乱阵脚......为什么？我们不理解。,"An instant of weakness, of disorder... why? We do not understand.","Мгновение слабости, миг потери равновесия... почему? Мы не понимаем."
-line-1404,变形者集群,我们......感到惋惜。,We find it... regrettable.,Мы... скорбим.
+line-1404,变形者集群,我们......感到惋惜。,We find it... regrettable.,Мы находим это... прискорбным.
 line-1406,温德米尔公爵,......,......,...
 line-1408,血魔大君,......,......,...
 line-1410,血魔大君,她已经没救了。就让这位强大的战士独自品味生命的凋零吧。,She's finished. Let this great warrior savor the fading of life.,Ей уже не помочь. Пусть эта великая воительница в одиночку вкусит увядание своей жизни.
@@ -510,7 +510,7 @@ line-1538,温德米尔公爵,他们撤退了吗？,Have they retreated?,Они �
 line-1540,戴菲恩,妈......妈......,Mo...ther...,Ма... мама...
 line-1542,戴菲恩,他们......离开了......,They're gone...,Они... ушли...
 line-1544,戴菲恩,妈妈，你......我马上叫医生来——,"Mother... I, I'll call for the doctors—","Мама, ты... я сейчас же позову врача —"
-line-1546,戴菲恩,你不会有事的，你可是温德米尔公爵！你可是我的妈妈！,You'll be fine. You're the Duke of Windermere. You're my mother.,"Ты будешь в порядке, ты же герцогиня Уиндем! Ты моя мама!"
+line-1546,戴菲恩,你不会有事的，你可是温德米尔公爵！你可是我的妈妈！,You'll be fine. You're the Duke of Windermere. You're my mother.,"Ты будешь в порядке, ты же герцогиня Уиндермир! Ты моя мама!"
 line-1548,戴菲恩,等着我，我马上就——,"Wait here, I'll—","Подожди меня, я сейчас же —"
 line-1550,温德米尔公爵,我竟然......没能解决掉他。,I couldn't beat him... I can't believe it...,Я ведь... не смогла покончить с ним.
 line-1551,温德米尔公爵,别走......戴菲恩，别走。,"Don't go, Delphine... don't go...","Не уходи... Дельфина, не уходи."
