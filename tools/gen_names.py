@@ -3,11 +3,12 @@
 
 Источники (в порядке приоритета снизу вверх):
   1. существующие ручные записи в glossary.json — не перетираются;
-  2. src/data/operator_names_map.json приложения (CN → RU, 441 персонаж);
+  2. translation/ru_RU/operator_names.json (char_id → RU, 454 персонажа);
+     дополнительно понимает старый формат operator_names_map.json;
   3. эвристики по общим ярлыкам безымянных NPC.
 
-    python3 tools/gen_names.py --operator-map /путь/к/operator_names_map.json
-    python3 tools/gen_names.py --operator-map ... --apply
+    python3 tools/gen_names.py
+    python3 tools/gen_names.py --apply
 """
 
 from __future__ import annotations
@@ -18,7 +19,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 GLOSSARY = REPO / "translation" / "ru_RU" / "glossary.json"
-DEFAULT_MAP = Path("/media/num/Something/NUM/ZOOT-ARCHIVE/src/data/operator_names_map.json")
+DEFAULT_MAP = REPO / "translation" / "ru_RU" / "operator_names.json"
+DEFAULT_DB = REPO.parent / "ZOOT-ARCHIVE" / "src" / "data" / "operators_database.json"
 
 # Общие ярлыки: китайская подпись → каноническая русская.
 # A/B/C-суффиксы обрабатываются автоматически (латинская буква → кириллица).
@@ -68,6 +70,7 @@ def with_letters(cn: str, ru: str) -> dict[str, str]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--operator-map", default=str(DEFAULT_MAP))
+    ap.add_argument("--operators-db", default=str(DEFAULT_DB))
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--limit", type=int, default=40)
     args = ap.parse_args()
@@ -80,11 +83,27 @@ def main() -> int:
     if Path(args.operator_map).is_file():
         data = json.loads(Path(args.operator_map).read_text(encoding="utf-8"))
         seen: dict[str, str] = {}
-        for value in data.values():
-            cn = (value.get("chineseName") or "").strip()
-            ru = (value.get("russianName") or "").strip()
-            if cn and ru:
-                seen.setdefault(cn, ru)
+        if isinstance(data.get("names"), dict):
+            # Новый формат: { "names": { "char_003_kalts": "Кальцит" } }.
+            # RU-имя сопоставляем с китайским по базе оперативников.
+            zh_by_id: dict[str, str] = {}
+            db_path = Path(args.operators_db)
+            if db_path.is_file():
+                for op in json.loads(db_path.read_text(encoding="utf-8")):
+                    if op.get("id") and op.get("nameZh"):
+                        zh_by_id[op["id"]] = op["nameZh"].strip()
+            for char_id, ru in data["names"].items():
+                cn = zh_by_id.get(char_id, "")
+                ru = (ru or "").strip()
+                if cn and ru:
+                    seen.setdefault(cn, ru)
+        else:
+            # Старый формат operator_names_map.json — по записям с chineseName.
+            for value in data.values():
+                cn = (value.get("chineseName") or "").strip()
+                ru = (value.get("russianName") or "").strip()
+                if cn and ru:
+                    seen.setdefault(cn, ru)
         for cn, ru in seen.items():
             if cn not in entries:
                 entries[cn] = ru
