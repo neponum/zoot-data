@@ -7,7 +7,7 @@ __chapter__,,Chapter Name,memory/story_clour_1_1,安身之处
 char-1,红云,红云,Vermeil,Вермель
 char-2,？？？,？？？,???,???
 char-3,安德切尔,安德切尔,Adnachiel,Аднахиэль
-char-4,芙蓉,芙蓉,Hibiscus,Гибискус
+char-4,芙蓉,芙蓉,Hibiscus,Хибискус
 char-5,近卫干员,近卫干员,Guard Operator,Гвардеец
 char-6,医疗干员,医疗干员,Medic Operator,Медик
 char-7,调香师,调香师,Perfumer,Парфюмер
@@ -23,7 +23,7 @@ line-23,红云,真吵……是这么用的吧？,Noisy... How do I use this thin
 line-26,红云,喂？,Hello?,Алло?
 line-28,？？？,红云……,Vermeil...,Вермель...
 line-39,安德切尔,咦，哪去了……抱歉红云，稍等一下哦。奇怪，明明放进工具箱里了的。,"Huh, where'd it go... Sorry, Vermeil, give me a sec. That's weird, I could've sworn I just put it in the toolbox.","Эй, куда оно делось... Прости, Вермель, секунду. Странно, я же положил в ящик с инструментами."
-line-40,安德切尔,喔！在这里！怎么被塞到配件盒里了。久等了——芙蓉？怎么是你？,"Oh, here it is! How'd it end up in the accessories box? Sorry to keep you waiting–– Hibiscus? What are you doing here?","О, вот! Как оно оказалось в коробке с запчастями? Прости за ожидание — Гибискус? Что ты тут делаешь?"
+line-40,安德切尔,喔！在这里！怎么被塞到配件盒里了。久等了——芙蓉？怎么是你？,"Oh, here it is! How'd it end up in the accessories box? Sorry to keep you waiting–– Hibiscus? What are you doing here?","О, вот! Как оно оказалось в коробке с запчастями? Прости за ожидание — Хибискус? Что ты тут делаешь?"
 line-42,芙蓉,安德切尔，你看见红云了吗？,"Adnachiel, have you seen Vermeil?","Аднахиэль, ты Вермель не видел?"
 line-44,安德切尔,我还想问你呢，红云刚刚还在这里的。,I was just about to ask you. She was here a moment ago.,Я как раз хотел тебя спросить. Она только что была здесь.
 line-45,安德切尔,我为她调整了义肢，想给她拿一份甜品来着。不过一下的工夫，她就不见了。,"I was adjusting her prosthetics and wanted to grab her some snacks, but she disappeared in the blink of an eye.",Я подправил ей протез и хотел отнести ей что-нибудь сладкое. А она в одно мгновение исчезла.
@@ -38,7 +38,7 @@ line-60,安德切尔,就是在调整完之后，她突然不由分说地塞给�
 line-62,芙蓉,她给了你什么，能给我看看吗？,What did she give you? Mind if I take a look?,Что она тебе дала? Можно посмотреть?
 line-64,安德切尔,喏，就是这个。,"Here, it's this.","Вот, это."
 line-66,芙蓉,兽牙吊饰……,A beast tooth necklace...,Подвеска из звериного клыка...
-line-68,安德切尔,对了芙蓉，既然你都来了，要不要尝尝我做的甜品——,"By the way, Hibiscus, since you're already here, want to try the dessert I just made––","Кстати, Гибискус, раз ты уже здесь, хочешь попробовать десерт, который я сделал —"
+line-68,安德切尔,对了芙蓉，既然你都来了，要不要尝尝我做的甜品——,"By the way, Hibiscus, since you're already here, want to try the dessert I just made––","Кстати, Хибискус, раз ты уже здесь, хочешь попробовать десерт, который я сделал —"
 line-70,安德切尔,欸，别急着走啊！,"Hey, don't just get up and leave like that!","Эй, не уходи сразу!"
 line-74,芙蓉,抱歉！下次一定！我得先去找红云问个明白！,"Sorry, next time! Promise! I need to find Vermeil first and see what's going on.",Прости! В другой раз! Мне нужно найти Вермель и всё выяснить!
 line-88,近卫干员,莉娜，你的黑眼圈好严重哦。最近没有休息好吗？,"Those are some serious bags around your eyes, Lina. Have you not been sleeping well lately?","Лина, у тебя такие круги под глазами. Ты плохо спала?"
@@ -98,7 +98,7 @@ line-240,红云,我……,I...,Я...
 line-245,红云,莱娜，我还不想离开。,"Lena, I don't want to go yet.","Лена, я ещё не хочу уходить."
 line-259,调香师,这就是事情的全部经过……等我追出门去的时候，她已经走得没影了。,"And that's what happened... By the time I got to the door, she was already gone without a trace.","Вот и всё... Когда я выбежала за дверь, она уже исчезла без следа."
 line-261,芙蓉,多谢……呼，看来得去其他地方找找了。假如接下来是要处理药草的话，实验室可能会是她的去处……我现在就去。,"Thank you... *sigh* Sounds like we'll need to look elsewhere. Hypothetically, if she needed to process the herbs next, then the lab would make sense... I'll head over and take a look.","Спасибо... Уф, поищем в других местах. Если ей нужно обработать травы, она может быть в лаборатории... Схожу туда."
-line-263,调香师,芙蓉，小红云话里的意思……她是要离开罗德岛了吗？,"Hibiscus, what did Vermeil mean when she said that? ...Is she going to leave Rhodes Island?","Гибискус, что она имела в виду, сказав, что не хочет уходить? Она хочет уйти с Родоса?"
+line-263,调香师,芙蓉，小红云话里的意思……她是要离开罗德岛了吗？,"Hibiscus, what did Vermeil mean when she said that? ...Is she going to leave Rhodes Island?","Хибискус, что она имела в виду, сказав, что не хочет уходить? Она хочет уйти с Родоса?"
 line-265,芙蓉,人事部没有收到她离职的申请。她在外勤任务中的表现也很出色，不可能过不了试用期。,"HR hasn't received a letter of resignation. She's been performing exceptionally in her field operations, and there's no way she failed her provisionary period.","Отдел кадров не получал её заявления. На внешних заданиях она работает блестяще, испытательный срок она точно прошла."
 line-266,芙蓉,总之……她的情况我也是一头雾水。,So... I'm just as confused about her situation as you are.,В целом я и сама в тупике.
 line-268,调香师,我更担心的是，送葬人先生带她回来的时候，是不是交代过，她家……,What I'm more worried about is whether Executor told her properly when he first brought her here. That her home is—,"Я больше беспокоюсь о том, предупредил ли её господин Исполнитель, когда привёл сюда, что её дом..."
@@ -219,9 +219,9 @@ line-544,芙蓉,只吃里面的蔬菜应该……还好？总要有力气找人�
 line-547,？？？,唔……,*sigh*...,Хм...
 line-549,芙蓉,（从办公室那边传来的声音？有人在加班吗……）,(A noise coming from the office? Is someone working overtime?),(Звук из кабинета? Кто-то работает сверхурочно...)
 line-551,芙蓉,你好，有人在办公室吗？,Hello? Is someone in here?,"Здравствуйте, кто-нибудь в кабинете?"
-line-559,红云,芙蓉？,Hibiscus?,Гибискус?
+line-559,红云,芙蓉？,Hibiscus?,Хибискус?
 line-564,芙蓉,红云！你竟然在这里！,Vermeil! So this is where you were!,Вермель! Вот ты где!
-line-566,红云,芙蓉，你在加班吗？,"Are you working overtime, Hibiscus?","Гибискус, ты работаешь сверхурочно?"
+line-566,红云,芙蓉，你在加班吗？,"Are you working overtime, Hibiscus?","Хибискус, ты работаешь сверхурочно?"
 line-568,芙蓉,你去哪里了？我一直在找你！,Where have you been? I was looking all over for you!,Где ты была? Я тебя везде искала!
 line-570,芙蓉,你为什么取消今天的治疗？你说你要离开罗德岛又是怎么回事？你身上的矿石病只是暂时抑制住了，离好转还差得远呢！,"Why did you suddenly cancel today's treatment? Why did you say you were leaving Rhodes Island? Your Oripathy has only been temporarily suppressed, so you're far from being fully healed up!","Почему ты отменила сегодняшнее лечение? И что значит, что ты уходишь с Родоса? Твоя орипатия только временно подавлена, до выздоровления ещё далеко!"
 line-571,芙蓉,我告诉你，你要是不能交代清楚，就别想从我眼前溜走！,"I'm telling you now – you better have a good explanation! Otherwise, I'm not letting you out of my sight!","Предупреждаю: если не объяснишь толком, я тебя не отпущу!"
@@ -240,7 +240,7 @@ line-592,芙蓉,（揭开盖子）,(Opens the lid),(Открывает крыш�
 line-594,红云,啊……,Umm...,Э-э...
 line-596,芙蓉,哇……好香。是炖肉吗？,Whoa... It smells amazing. Is this stewed meat?,Ого... как вкусно. Это тушёное мясо?
 line-598,红云,不是这个！,Wrong one!,Не это!
-line-599,红云,啊，一定、一定是我把锅拿错了！芙蓉，我现在就去换回来！等等我！,"Oh no, I... I must've grabbed the wrong pot! Hibiscus, let me go get the right one! Just wait here!","Ох, я... я наверное, перепутала кастрюли! Гибискус, я сбегаю, поменяю! Подожди здесь!"
+line-599,红云,啊，一定、一定是我把锅拿错了！芙蓉，我现在就去换回来！等等我！,"Oh no, I... I must've grabbed the wrong pot! Hibiscus, let me go get the right one! Just wait here!","Ох, я... я наверное, перепутала кастрюли! Хибискус, я сбегаю, поменяю! Подожди здесь!"
 line-601,芙蓉,等一下……你是在这里专门等着我吗？等着把这个东西给我？,Hold on... You've been waiting here the whole time? Just to give me this?,Постой... ты всё это время ждала здесь? Только чтобы отдать мне это?
 line-602,芙蓉,难道你今天消失一天是为了这个？,That's the reason you've been missing for the whole day?,Неужели ты весь день пропадала из-за этого?
 line-604,红云,可这不是我想给你的东西……,But this isn't what I wanted to give you...,"Но это не то, что я хотела тебе дать..."
@@ -266,14 +266,14 @@ line-638,芙蓉,你听明白了吗？,Do you get it now?,Ты поняла?
 line-640,红云,……,......,...
 line-642,芙蓉,没明白也没关系！总之真相搞清楚了，呼，一下子就感觉轻松多了！,"Even if you don't, that's fine too! In any case, now that I've figured out what's going on... Phew, that's a load off my chest!","Не поняла — и ладно! Главное, правда выяснилась, фу, сразу легче!"
 line-643,芙蓉,啊炖肉！快，找个地方把锅放下！既然是你给我做的，尝几块应该也不要紧……,"Oh, uhh, the pot of stewed meat! Quickly, find somewhere to put it! Since you made it for me, it can't hurt to try a few pieces, right?","Ах, тушёное мясо! Быстро, найди куда поставить кастрюлю! Раз ты для меня готовила, пару кусков можно попробовать..."
-line-645,红云,芙蓉，罗德岛对你来说……,"Hibiscus, what is Rhodes Island to you...?","Гибискус, а Родос для тебя..."
+line-645,红云,芙蓉，罗德岛对你来说……,"Hibiscus, what is Rhodes Island to you...?","Хибискус, а Родос для тебя..."
 line-647,芙蓉,给，餐具拿着。我们赶紧一起吃。你多吃点！要在他们赶来上班之前吃光……,"Here, take these utensils. Let's eat up! Dig in, and don't be shy! We need to finish everything before they show up to start their shift...","На, возьми приборы. Давай есть вместе. Ешь больше! Надо всё съесть, пока они не пришли на смену..."
 line-649,芙蓉,嗯？你刚刚有问我什么吗？,Huh? What were you asking me?,Хм? Ты что-то меня спросила?
 line-651,红云,……不，什么也没有。,"...Never mind, it's nothing.","...Нет, ничего."
 line-662,,五天后，红云假期的最后一天。,"Five days later, on the last day of Vermeil's vacation.",Через пять дней — последний день отпуска Вермель.
 line-665,医疗干员,早上好，红云。,"Good morning, Vermeil.","Доброе утро, Вермель."
 line-667,红云,早上好，莉娜。,"Good morning, Lina.","Доброе утро, Лина."
-line-669,医疗干员,今天也来得很准时呀。芙蓉在里面等你。,You're right on time today too. Hibiscus is waiting for you inside.,И сегодня ты вовремя. Гибискус ждёт тебя внутри.
+line-669,医疗干员,今天也来得很准时呀。芙蓉在里面等你。,You're right on time today too. Hibiscus is waiting for you inside.,И сегодня ты вовремя. Хибискус ждёт тебя внутри.
 line-670,医疗干员,嗯？,Huh?,Хм?
 line-680,,红云站在门旁，安静地看着医疗部的门牌。,"Vermeil stands outside, quietly looking at the doorplate of the Medical Department.",Вермель стоит у двери и тихо смотрит на табличку медотсека.
 line-681,,片刻后，她转身向房间内走去。,"After a brief moment, she turns and walks inside the room.",Через мгновение она поворачивается и входит в комнату.

@@ -7,7 +7,7 @@ __chapter__,,Chapter Name,activities/act18side/level_act18side_03_beg,自由射�
 char-1,黑键,黑键,Ebenholz,Эбенхольц
 char-2,白垩,白垩,Kreide,Белый мел
 char-3,资历尚浅的店员,资历尚浅的店员,Inexperienced Clerk,Младший продавец
-char-4,芙蓉,芙蓉,Hibiscus,Гибискус
+char-4,芙蓉,芙蓉,Hibiscus,Хибискус
 char-5,和善的感染者,和善的感染者,Friendly Infected,Добросердечный инфицированный
 char-6,迟疑的感染者,迟疑的感染者,Skittish Infected,Колеблющийся инфицированный
 char-7,车尔尼,车尔尼,Czerny,Черни
@@ -57,7 +57,7 @@ line-90,黑键,就算跟那个人打一架，我也得把你带进这家店。,"
 line-97,资历尚浅的店员,万分抱歉，本店向两位致以诚挚的歉意。,We would like to extend our sincerest apologies to both of you.,"Тысяча извинений, магазин приносит вам глубочайшие соболезнования."
 line-99,资历尚浅的店员,店长马上就来，他将亲自为两位介绍本店的乐器......,"The manager will be here shortly, and he will personally show you our instruments.","Управляющий сейчас придёт, он лично покажет вам наши инструменты..."
 line-108,芙蓉,您好，请问您现在有时间吗？,"Excuse me, are you busy right now?","Здравствуйте, у вас есть свободная минутка?"
-line-110,和善的感染者,是芙蓉呀。,"Oh, it's Hibiscus!","О, Гибискус."
+line-110,和善的感染者,是芙蓉呀。,"Oh, it's Hibiscus!","О, Хибискус."
 line-111,和善的感染者,有的有的。,I've got plenty of time.,"Да, конечно."
 line-113,芙蓉,关于您的病情......,It's about your condition...,По поводу вашего состояния...
 line-127,白垩,呼......,Phew...,Фух...
@@ -97,8 +97,8 @@ line-203,白垩,所以，我需要一些纪念，保证我不会忘光。,"So, I
 line-205,黑键,......纪念。,"Keepsakes, huh...?",...Памятные вещи.
 line-207,黑键,那这次呢？你打算拿什么纪念车尔尼？,What about right now? What do you plan to remember Czerny by?,А в этот раз? Чем ты планируешь увековечить память о Черни?
 line-209,白垩,请他给我签个名就好。,I suppose a signature would do just fine.,Просто попрошу у него автограф.
-line-211,黑键,罗德岛的芙蓉呢？,What about Hibiscus from Rhodes Island?,А как же Гибискус из Родос?
-line-213,白垩,芙蓉的话，或许可以找她要一个带罗德岛标志的空药瓶？,"For Hibiscus, maybe an empty medicine bottle with the Rhodes Island logo?","Гибискус? Может, попрошу у неё пустой флакон из-под лекарства с эмблемой Родоса?"
+line-211,黑键,罗德岛的芙蓉呢？,What about Hibiscus from Rhodes Island?,А как же Хибискус из Родос?
+line-213,白垩,芙蓉的话，或许可以找她要一个带罗德岛标志的空药瓶？,"For Hibiscus, maybe an empty medicine bottle with the Rhodes Island logo?","Хибискус? Может, попрошу у неё пустой флакон из-под лекарства с эмблемой Родоса?"
 line-215,黑键,噗，这也太随便了。,Pfft. You're too easy to please.,"Ха, это как-то слишком просто."
 line-217,白垩,只要能让我想起来就好，形式不重要。,"So long as it helps me remember, the actual object doesn't matter.","Мне важно только то, чтобы вещь помогала вспомнить. Форма не имеет значения."
 line-219,黑键,我呢？就是这把大提琴了？,"What about me then? It'd be this cello, wouldn't it?",А я? Ты запомнишь меня благодаря этой виолончели?
@@ -122,7 +122,7 @@ line-253,黑键,......,......,...
 line-255,白垩,走吧，我也想找车尔尼先生试试你给我买的琴。,Let's go. I want to see him so we can try out the cello you just got for me.,"Пойдём. Я хочу сыграть господину Черни на инструменте, который ты купил."
 line-257,白垩,这么好的琴，如果没有懂行的听众，那也太可惜了。,It'd be a shame if such a wonderful instrument didn't have a knowledgeable audience.,"Такой прекрасный инструмент, и без знающих слушателей? Это же просто преступление."
 line-266,芙蓉,您好，请问您有时间吗？,"Excuse me, are you busy right now?","Здравствуйте, у вас есть время?"
-line-268,迟疑的感染者,芙蓉？不好意思，我不是很有空......,"Hibiscus? Sorry, but now's not a very good time.","Гибискус? Прости, сейчас не особо..."
+line-268,迟疑的感染者,芙蓉？不好意思，我不是很有空......,"Hibiscus? Sorry, but now's not a very good time.","Хибискус? Прости, сейчас не особо..."
 line-270,芙蓉,您只需要回答几个问题就行。,I'd just like you to answer a few questions.,Вам нужно всего лишь ответить на несколько вопросов.
 line-272,芙蓉,如果其中有您不愿意回答的，您也可以选择不回答。,You're also free to not answer if there's anything you're not comfortable disclosing.,"Если на какой-то из них вы не захотите отвечать, можете просто пропустить его."
 line-274,迟疑的感染者,不抽我的血？,You're not gonna take my blood?,Без забора крови?

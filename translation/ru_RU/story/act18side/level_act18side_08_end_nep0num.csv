@@ -5,7 +5,7 @@ __episode__,,Episode ID,,act18side
 __chapter__,,Chapter Name,activities/act18side/level_act18side_08_end,命运
 ,,,,
 char-1,爷爷,爷爷,Grandpa,Дедушка
-char-2,芙蓉,芙蓉,Hibiscus,Гибискус
+char-2,芙蓉,芙蓉,Hibiscus,Хибискус
 char-3,黑键,黑键,Ebenholz,Эбенхольц
 char-4,格特鲁德,格特鲁德,Gertrude,Гертруда
 char-5,别格勒,别格勒,Biegler,Беглер
@@ -19,7 +19,7 @@ line-12,爷爷,这片大地欠你这么多，你又何必做到这一步？,Why 
 line-14,芙蓉,老先生？！,Sir?!,Старик?!
 line-16,芙蓉,请您赶快离开！这里的源石活性正在不断上升！,You must leave now! Originium activity is rising rapidly in this area!,"Пожалуйста, уходите отсюда как можно скорее! Активность ориджиниума здесь постоянно растет!"
 line-18,爷爷,我还想见我孙子最后一面呢。,I want to see my grandson one last time.,Я просто хотел увидеть своего внука в последний раз.
-line-20,黑键,就差最后一下了，芙蓉，拜托你牵制他的注意力——,"Only a little further, Hibiscus. Distract him...","Остался последний рывок, Гибискус, прошу тебя, отвлеки его внимание —"
+line-20,黑键,就差最后一下了，芙蓉，拜托你牵制他的注意力——,"Only a little further, Hibiscus. Distract him...","Остался последний рывок, Хибискус, прошу тебя, отвлеки его внимание —"
 line-22,爷爷,白垩，爷爷在这儿。,"Kreide, grandpa's here.","Белый мел, дедушка здесь."
 line-24,黑键,您？！,You...,Вы?!
 line-26,爷爷,白垩，我亲爱的孩子。,"Kreide, my boy.","Белый мел, мое дорогое дитя."
@@ -109,7 +109,7 @@ line-272,黑键,救治？现在要救治的是白垩啊！,Treatment? It's Kreid
 line-274,芙蓉,黑键，他......,"Ebenholz, he's...","Эбенхольц, он..."
 line-276,黑键,......,......,...
 line-278,黑键,别。,Don't.,Нет.
-line-279,黑键,别说那个词，芙蓉，我求求你......,"Don't say it, Hibiscus. I beg you...","Не произноси этого слова, Гибискус, умоляю тебя..."
+line-279,黑键,别说那个词，芙蓉，我求求你......,"Don't say it, Hibiscus. I beg you...","Не произноси этого слова, Хибискус, умоляю тебя..."
 line-281,芙蓉,......好。,Alright.,...Хорошо.
 line-282,芙蓉,他......毕竟是感染者，黑键，就当是为他考虑，如果你不想联系感染者临终事务处，至少找个密封性良好的房间......,"He... he's Infected, Ebenholz. If you don't want Palliative Services to get involved, at least find a room that's isolated, for his own sake.","Он... в конце концов, он инфицированный, Эбенхольц. Если хочешь проявить заботу о нем, если не хочешь обращаться в Службу поддержки для умирающих, то хотя бы найди комнату с хорошей герметичностью..."
 line-284,黑键,我明白，我明白......,"I know, I know...","Я понимаю, я понимаю..."
@@ -123,7 +123,7 @@ line-308,黑键,白垩，我们马上就到了。,"We're almost there, Kreide.",
 line-309,黑键,很快的，很快我们就到了。,Just a little longer.,"Очень скоро, мы уже почти пришли."
 line-311,白垩？,谢谢。,Thank you.,Спасибо.
 line-320,黑键,你还——活着？！,You're—You're still alive!,Ты ещё... жив?!
-line-321,黑键,我这就带你出去，去找芙蓉——,I'll take you to Hibiscus—,"Я сейчас же вынесу тебя отсюда, к Гибискусу..."
+line-321,黑键,我这就带你出去，去找芙蓉——,I'll take you to Hibiscus—,"Я сейчас же вынесу тебя отсюда, к Хибискусу..."
 line-323,白垩？,把我安顿在这座建筑里吧。,Lay me to rest in this building.,"Оставь меня здесь, в этом здании."
 line-324,白垩？,如果你以后还能回到夕照区，你就会想起，你有一个很好很好的朋友，你和他在这里争吵过，欢笑过......,"If you return to The Afterglow someday, you'll remember that you once had a good friend, with whom you've laughed and argued here...","Если когда-нибудь вернешься в район Заката, то вспомнишь, что у тебя был очень, очень хороший друг, с которым ты здесь спорил, смеялся..."
 line-325,白垩？,最后，你和他共同献上了一场精彩的合奏。,"And at the last, put on a duet to remember.",И в конце концов вы вместе исполнили прекрасный дуэт.

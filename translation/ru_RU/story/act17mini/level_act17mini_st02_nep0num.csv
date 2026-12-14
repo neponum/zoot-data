@@ -10,7 +10,7 @@ char-3,断角帮老大,断角帮老大,Broken Horn Boss,Главарь банд�
 char-4,凶悍的雇佣兵,凶悍的雇佣兵,Fierce Mercenary,Грозный наемник
 char-5,干瘦的萨卡兹男性,干瘦的萨卡兹男性,Gaunt Sarkaz,Худощавый сарказец
 char-6,归乡雇佣兵,归乡雇佣兵,Returned Mercenary,Наемник-возвращенец
-char-7,妮芙,妮芙,Nymph,Нив
+char-7,妮芙,妮芙,Nymph,Нимф
 char-8,独居的老人,独居的老人,Old Woman,Одинокая старушка
 char-9,悠闲的路人,悠闲的路人,Leisurely Passerby,Праздный прохожий
 char-10,珀耳,珀耳,Pohl,Пер
@@ -57,10 +57,10 @@ line-100,干瘦的萨卡兹男性,断角帮的那些愣头青为了半截黑砖�
 line-102,归乡雇佣兵,顾问老大在，这些小混混闹不起来的。,"Well, they'll stay in line with the Consultant watching them.","Пока Советник на месте, эти уличные бандиты ничего не сделают."
 line-104,干瘦的萨卡兹男性,反正我可劝过你了。还有，往前边那儿也绕着走，瞧见那两位了吗？,"Don't say I didn't warn you. And I would take the long way round, if I were you. You see those two over there?","Я тебя предупредил. И обходи стороной ту сторону, видишь тех двоих?"
 line-106,归乡雇佣兵,哪里？,Where?,Где?
-line-126,干瘦的萨卡兹男性,小妮芙你见过。旁边那个面生些，不过应该是位巫妖。,"You know Nymph. Don't know the other one, but she looks like a Lich.","Малышку Нив ты видел. А тот, что рядом, мне не знаком, но, похоже, это лич."
+line-126,干瘦的萨卡兹男性,小妮芙你见过。旁边那个面生些，不过应该是位巫妖。,"You know Nymph. Don't know the other one, but she looks like a Lich.","Малышку Нимф ты видел. А тот, что рядом, мне не знаком, но, похоже, это лич."
 line-127,干瘦的萨卡兹男性,前些日子，你还没回卡兹戴尔的时候，就是他们在这儿管事。,Those two were keeping order around here before you came back.,"Несколько дней назад, когда ты ещё не вернулся в Каздель, именно они здесь всем управляли."
 line-129,归乡雇佣兵,巫妖？他们跑这来做什么，不怕把漂亮鞋子踩脏了？,A Lich? What are they doing here? Isn't she worried about getting her nice shoes dirty?,Личи? Что они тут забыли? Не боятся испачкать свои модные туфли?
-line-131,干瘦的萨卡兹男性,也不能这么说，兴许是小妮芙的朋友呢，有说有笑的。,Might be Nymphy's friend. Look how they're laughing with each other.,"Ну, может, друзья Нив. Вон как о чем-то болтают."
+line-131,干瘦的萨卡兹男性,也不能这么说，兴许是小妮芙的朋友呢，有说有笑的。,Might be Nymphy's friend. Look how they're laughing with each other.,"Ну, может, друзья Нимф. Вон как о чем-то болтают."
 line-132,干瘦的萨卡兹男性,嘿！烧锅炉的终于来了！大脑袋，借你推车用一下啊。,"There's the boiler man! Gotta borrow your cart, Big Head.","Эй! Кочегары, наконец-то! Большеголовый, одолжи свою тележку ненадолго."
 line-134,归乡雇佣兵,叫啥？,What did you just say?,Как ты меня назвал?
 line-136,干瘦的萨卡兹男性,大、大哥！老大！嘿嘿，您慢慢溜达着，我先去拉破烂了。,"I-I mean, Big Guy! Have a nice stroll, I've got junk to sell.","Б-братан! Босс! Хе-хе, гуляй не спеша, я побежал за своим мусором."
@@ -76,9 +76,9 @@ line-173,妮芙,这个小盒子看起来有点像是那些佣兵会用的通讯�
 line-175,埃芒加德,有这个就不错了，本来打算用废纸折一个壳子的。,Be glad you got that. I was planning to make the case out of scrap paper.,"Скажи спасибо, что вообще это есть. Я изначально собиралась сделать корпус из обрывков бумаги."
 line-177,妮芙,可是，埃米，我怎么觉得这东西比起一张藏宝地图也没严肃到哪儿去......,But this doesn't look much more serious than a treasure map.,"Но, Эми, почему мне кажется, что эта штука ненамного серьезнее карты сокровищ..."
 line-179,妮芙,哎呀，我开玩笑的！别拿走呀！,"Hey, I was joking! Give it back!","Ой, я шучу! Не забирай её обратно!"
-line-181,埃芒加德,我还要回去盯着工匠修补大熔炉，老师给的账本也还没来得及核对。妮芙，寻找死魂灵碎片的事就拜托你了。,"I have to keep an eye on the furnace repairs, and review the books that my master gave me. I'm counting on you to find the revenant fragments, Nymph.","Мне пора возвращаться, следить за мастерами, чинящими большую печь, да и бухгалтерские книги учителя ещё не сверены. Поиск фрагментов души оставляю на тебя, Нив."
+line-181,埃芒加德,我还要回去盯着工匠修补大熔炉，老师给的账本也还没来得及核对。妮芙，寻找死魂灵碎片的事就拜托你了。,"I have to keep an eye on the furnace repairs, and review the books that my master gave me. I'm counting on you to find the revenant fragments, Nymph.","Мне пора возвращаться, следить за мастерами, чинящими большую печь, да и бухгалтерские книги учителя ещё не сверены. Поиск фрагментов души оставляю на тебя, Нимф."
 line-183,妮芙,突然这么客气干什么？谁都会有忙不过来的时候，朋友不就是要在这种时候互相帮助的吗？,Of course! That's what friends are for.,"Чего это ты вдруг такая вежливая? У каждого бывают моменты, когда дел невпроворот. На то они и друзья, чтобы помогать друг другу в таких случаях, верно?"
-line-185,埃芒加德,那些人说得真没错，妮芙小姐果然是卡兹戴尔最温柔善良的笞心魔！,"They were right! You're the kindest, gentlest Djall in all Kazdel!",Они не ошиблись. Мисс Нив — самый добрый и мягкий истязатель во всем Казделе!
+line-185,埃芒加德,那些人说得真没错，妮芙小姐果然是卡兹戴尔最温柔善良的笞心魔！,"They were right! You're the kindest, gentlest Djall in all Kazdel!",Они не ошиблись. Мисс Нимф — самый добрый и мягкий истязатель во всем Казделе!
 line-187,妮芙,谁、谁说的呀？卡兹戴尔一共就没几个笞心魔，我也只是帮朋友做点力所能及的事罢了。,Wh-Who says? There aren't that many Djaj in Kazdel. I'm just helping out a friend.,"К-кто это сказал? В Казделе истязателей-то всего ничего, я просто помогаю друзьям чем могу."
 line-189,妮芙,你快回去忙你的工作吧，我......我也该出发了！,"Well, you get back to work. I-I got to go myself!","Беги уже, делай свои дела, а я... мне тоже пора в путь!"
 line-204,妮芙,就是这里吗？老奶奶，您确定看见一颗流星掉进这里了吗？,Are you sure? Is this where you saw the meteor fall?,"Это здесь? Бабушка, вы уверены, что видели, как метеорит упал именно сюда?"
@@ -96,7 +96,7 @@ line-226,独居的老人,盐巴？昨晚没放盐巴啊。,Fried rice? There's n
 line-228,妮芙,算了......来都来了，不如找这些佣兵问问。,Never mind... I guess I might as well ask the mercenaries.,"Забудь... Раз уж я здесь, спрошу у этих наемников."
 line-230,妮芙,您歇着吧，老奶奶。我下次带点烤土豆来看望您。,"Get some rest, granny, I'll bring roast potatoes next time.","Отдыхайте, бабушка. В следующий раз принесу вам печеной картошки."
 line-232,独居的老人,谢谢啊。我爱吃烤焦点的。,Thanks. I like mine a little charred.,Спасибо. Люблю поджаристую.
-line-235,,妮芙向前走去，眼前这间院子并不大，却堆放了不少东西。,"Nymph keeps walking. The courtyard is not big, but there are a lot of things here.","Нив двинулась вперед. Дворик был небольшим, но заставленным кучей вещей."
+line-235,,妮芙向前走去，眼前这间院子并不大，却堆放了不少东西。,"Nymph keeps walking. The courtyard is not big, but there are a lot of things here.","Нимф двинулась вперед. Дворик был небольшим, но заставленным кучей вещей."
 line-236,,那些从前线撤退回来的雇佣兵们就被安排住在这里。院子的角落里放着一些简易的烤炉，炉膛里的灰堆尚未完全熄灭。,"Mercenaries who back from the front lines have set up camp. Simple ovens bake in a corner, with embers still smoldering inside.","Здесь разместили наемников, вернувшихся с фронта. В углу двора стояли импровизированные жаровни, пепел в которых ещё не остыл."
 line-239,妮芙,您好......请问有人在吗？,Hello... anybody here?,Здравствуйте... Есть кто-нибудь?
 line-245,悠闲的路人,你来晚了。,You're too late.,Ты опоздала.
@@ -124,7 +124,7 @@ line-288,悠闲的路人,往前走到头，右拐，一直走到火烧尾巴路�
 line-290,妮芙,谢谢你！对了，我还不知道你的名字呢。,"Thanks! Say, what's your name?","Спасибо! Кстати, я даже не знаю твоего имени."
 line-292,悠闲的路人,这里的人都叫我......,They call me...,Местные зовут меня...
 line-294,悠闲的路人,嗯，你叫我珀耳就行......,"Well, you can call me Pohl.",Зови меня Пер.
-line-296,妮芙,我叫妮芙！,I'm Nymph!,Я Нив!
+line-296,妮芙,我叫妮芙！,I'm Nymph!,Я Нимф!
 line-303,,阴沉的天空中突然响起闷雷声，但抬头望去，却并没有雨滴飘落。,"There is a sudden crack of thunder in the dark sky, but no raindrops fall.","В пасмурном небе раздался раскат грома, но ни одной капли дождя не упало."
 line-304,,声音在矮墙、砖砾和深埋的管道间来回碰撞，沉闷厚重的外壳逐渐剥落，露出了带着铁锈和灰尘味道的本来质地。,"The sound echoes through the walls, rubble and buried pipelines. The thick and heavy shell begins to peel off, revealing the original texture beneath.","Звук эхом отражался от стен и труб, глухая оболочка постепенно спадала, обнажая истинную суть, пропахшую ржавчиной и пылью."
 line-308,珀耳,到时间了！一不留神闲聊了这么久。我还得去立体农场那边整点便宜蔬菜，赶时间，先走了。再见！,"Oh dear, look at the time! It's been a pleasure talking to you, but I have to get some veggies from the Vertical Farm. Gotta rush, bye!","Время вышло! Заболтался я с тобой. Надо сходить на вертикальную ферму за дешевыми овощами, тороплюсь. Пока!"
@@ -180,12 +180,12 @@ line-468,妮芙,嘶！疼不疼呀？好端端的干嘛要戳自己手指呢？�
 line-472,断角帮新人,你——走开！,You—get lost!,Ты — проваливай!
 line-482,妮芙,应该就是这个地方了，可是该怎么进去呢？,"This should be the place, but how do I get in?","Кажется, это здесь, но как же мне попасть внутрь?"
 line-484,妮芙,之前只是听说断角帮里都是些不守规矩的年轻人，现在看来......,"I've heard that the Broken Horns are a bunch of unruly young kids, and now...","Раньше только слышала, что в «Сломанном Роге» одни смутьяны, а теперь вижу..."
-line-486,妮芙,快想想，妮芙，脑子里的名字们转一转，有没有能帮上忙的？,"Come on, Nymph. Think of your friends. Could anyone help?","Думай, Нив, вспоминай имена в голове, может, кто-то поможет?"
+line-486,妮芙,快想想，妮芙，脑子里的名字们转一转，有没有能帮上忙的？,"Come on, Nymph. Think of your friends. Could anyone help?","Думай, Нимф, вспоминай имена в голове, может, кто-то поможет?"
 line-487,妮芙,这个不行，这个也不行，这个倒是能在帮派大会里说上话，不过她好像已经不在卡兹戴尔了......,"Not this one, not that one either. This one might have some influence at a gang meeting, but I don't think she's in Kazdel anymore...","Этот не подойдет, тот тоже... О, вот этот мог бы договориться, но, кажется, его уже нет в Казделе..."
 line-489,妮芙,......这个呢？顾问先生，这片街区的大小帮派都得遵守他的规矩，他绝对能帮上忙！只是，我从来没见过他，也不知道他住在哪里。,"What about the Consultant? All the gangs in this district listen to him. But I've never seen him, and I don't know where he lives.","...А этот? Советник, все банды района обязаны соблюдать его правила, он точно поможет! Только вот я никогда его не видела и не знаю, где он живет."
 line-491,妮芙,干脆就在这里等着好了，帮派大会一直都是他来主持，他肯定会从这里经过的，嗯！,I should just wait here. He's always the one officiating the gang meetings. I'm sure he'll come by.,"Тогда подожду здесь, он ведь всегда ведёт собрания, точно будет проходить мимо, да!"
 line-510,妮芙,怎么一个人都没来？！,...No one's coming?!,Почему никого нет?!
-line-513,悠闲的声音,在等人吗，妮芙小姐？,"Are you waiting for someone, Miss Nymph?","Кого-то ждёте, мисс Нив?"
+line-513,悠闲的声音,在等人吗，妮芙小姐？,"Are you waiting for someone, Miss Nymph?","Кого-то ждёте, мисс Нимф?"
 line-519,妮芙,珀耳先生！你买到蔬菜了吗？,Pohl! Did you get your veggies?,Мистер Пер! Вы купили овощи?
 line-521,珀耳,去得稍微晚了点，只剩下红薯了。那边的农夫脾气很大，不让我随便挑，费了些口舌才买到几个品相不错的。你瞧瞧——,"I was a little late. All they had left was sweet potatoes. That farmer's a grumpy one, he doesn't let you pick. It took a lot of sweet-talking to get a few decent-looking ones.","Опоздал, остался только батат. Фермер там злой, выбирать не дает, еле-еле выторговал несколько хороших штук. Глядите-ка."
 line-523,妮芙,哇，红薯原来可以长到这么大吗？我平时吃的个头还不到这个的三分之一呢。,"Wow, sweet potatoes can get this big? The ones I know aren't even a third the size.","Ого, неужели батат может быть таким большим? Те, что я обычно покупаю, в три раза меньше."
@@ -203,13 +203,13 @@ line-545,妮芙,是的！你也看到了吗？昨晚的烟花......,Yes! You saw
 line-547,珀耳,昨晚的烟花就是从大熔炉里飞出来的。可当时大熔炉里应该正在进行安抚仪式，难道真是......死魂灵？但为什么来的是你？那些巫妖呢？,They came from the Furnace. But wasn't the appeasement ceremony in progress then? Are we talking about... revenants? But why are you here? What about the Liches?,"Фейерверк вылетел из большой печи. Но там должен был проходить ритуал умиротворения, неужели это... фрагменты души? Но почему пришли вы? Где те личи?"
 line-549,妮芙,欸？你都知道？,Huh? You know about all that?,А? Вы всё знаете?
 line-551,珀耳,唉，运气真差，我还以为那种奇怪的感觉是我的错觉......怎么又是最坏的情况啊。,"Just my luck, I thought I was imagining things... this is even worse than I thought.","Удачи никакой, думал это лишь мое воображение... Опять худший вариант."
-line-553,珀耳,妮芙，你刚才一直在这里对吧？你总共听到大铁桶被敲响了几次？,"You've been standing here for a while, right? How many times did they bang the steel bucket?","Нив, вы были здесь всё время? Сколько раз ударили в бочку?"
+line-553,珀耳,妮芙，你刚才一直在这里对吧？你总共听到大铁桶被敲响了几次？,"You've been standing here for a while, right? How many times did they bang the steel bucket?","Нимф, вы были здесь всё время? Сколько раз ударили в бочку?"
 line-555,妮芙,好像是三次。,"Three times, I think.","Кажется, три раза."
 line-557,珀耳,帮派大会已经开始了。今天不该花那么长时间去买菜的。,The gang meeting has started. I shouldn't have spent so much time shopping today.,Собрание началось. Не стоило сегодня тратить столько времени на поход за овощами.
 line-559,妮芙,珀耳先生，其实我觉得现在也还来得及，他们应该还是会等顾问先生来主持......,It may not be too late. I think they'll wait for the Consultant...,"Мистер Пер, думаю, ещё не поздно, они всё равно должны ждать Советника..."
 line-561,珀耳,有道理，没有顾问主持的帮派大会，和关起门来打架没什么区别。,Fair point. A gang meeting without the Consultant is basically a brawl.,"Справедливо. Собрание без Советника — это не собрание, а просто потасовка."
 line-563,珀耳,呼......,Hmm...,Фух...
-line-565,珀耳,也不知道你今天的运气该算是好还是不好。妮芙，跟着我，我们去把这个麻烦事解决掉吧。,"Well, it's your lucky day, Nymph. Or maybe unlucky day. Come on, let's get this trouble all fixed up.","Не знаю, удача это для вас или нет. Нив, идемте, решим это дело."
+line-565,珀耳,也不知道你今天的运气该算是好还是不好。妮芙，跟着我，我们去把这个麻烦事解决掉吧。,"Well, it's your lucky day, Nymph. Or maybe unlucky day. Come on, let's get this trouble all fixed up.","Не знаю, удача это для вас или нет. Нимф, идемте, решим это дело."
 line-567,妮芙,欸？不对，等一下！你大概还没弄清这是怎么回事......,"Huh? No, wait! You don't even know what's going on...","Э? Нет, подождите! Вы, наверное, ещё не разобрались, что тут происходит..."
 line-569,珀耳,没关系，我们边走边说。我先讲一下我的推测，有不对的地方你可以随时纠正我。,"I'll tell you my theory on the way, and you can correct me, if I'm wrong.","Ничего, пойдемте и обсудим. Расскажу свою теорию, если что не так — поправите."
 line-581,严肃的雇佣兵,放屁！我们绝对不同意！,Beastshit! No goddamned way!,Чушь! Мы категорически против!
@@ -234,10 +234,10 @@ line-632,珀耳,最近手腕不太好，不方便写字，你有意见吗？还�
 line-634,珀耳,哎呀，差点忘记你不识字了。,"Oh, I forgot, you can't read.","Ой, забыл, ты же не умеешь писать."
 line-636,珀耳,既然人都到齐了，大会就开始吧。除非......谁还有别的要紧事？,"Well, everyone's here. Let's get started... unless someone has something important to do.","Раз все собрались, начнём. Если, конечно, у кого-то есть другие важные дела?"
 line-638,沉稳的女性,没有，我们都没有。赶紧开始吧，顾问老大，这块铁疙瘩到底怎么分，大家都等着您来定夺呢。,Not at all. We're all waiting on you to decide how to split the piece of iron.,"Нет, других нет. Начинайте, Советник, все ждут, как делить эту железяку."
-line-643,,一块麻布被掀开，激起呛鼻的灰尘。妮芙用手背挡住鼻子，眯着眼向那块破布之下看去——,"The cloth over it is pulled away, stirring up a cloud of dust. Nymph covers her nose with the back of her hand and squints at what lay underneath.","Ткань откинули, подняв облако едкой пыли. Нив прикрыла нос рукой и прищурилась, глядя под тряпку —"
+line-643,,一块麻布被掀开，激起呛鼻的灰尘。妮芙用手背挡住鼻子，眯着眼向那块破布之下看去——,"The cloth over it is pulled away, stirring up a cloud of dust. Nymph covers her nose with the back of her hand and squints at what lay underneath.","Ткань откинули, подняв облако едкой пыли. Нимф прикрыла нос рукой и прищурилась, глядя под тряпку —"
 line-644,,一块烟熏火燎过的大石头，嵌满了碎裂的源石，在被砸破的外壳之下，竟露出蜂窝状的锈蚀痕迹。,"It is a large rock that has been touched by fire and smoke, with broken Originium pieces scattered across the surface. Underneath the cracked exterior are honeycomb-shaped rust marks.","Огромный опаленный камень, пронизанный осколками Ориджиниума, под разбитой оболочкой обнажал сотообразные следы коррозии."
 line-645,,被称作“黑姐”的女性从腰间拔出改锥，在开裂处撬下一小块红锈。被尘烟搅动的光线斜着照过去，反射出淡淡的蓝光。,"The woman, whom the others called Ebony, takes out a screwdriver and pries a small piece of rust from the crack. Light shines through the smoke upon it, reflecting a faint blue glow.",Женщина по прозвищу «Чёрная» вынула отвертку и отковырнула кусочек красной ржавчины. Свет под углом отразился голубоватым сиянием.
-line-646,,在这淡蓝色泽出现的一瞬间，挂在妮芙手腕上的探测装置便不安地抖动起来，仿佛也感受到了一丝寒意。,"The device on Nymph's wrist trembles, as though it just felt a chill.","В момент появления этого сияния устройство на запястье Нив тревожно завибрировало, словно почувствовав холод."
+line-646,,在这淡蓝色泽出现的一瞬间，挂在妮芙手腕上的探测装置便不安地抖动起来，仿佛也感受到了一丝寒意。,"The device on Nymph's wrist trembles, as though it just felt a chill.","В момент появления этого сияния устройство на запястье Нимф тревожно завибрировало, словно почувствовав холод."
 line-648,珀耳,异铁含量倒是不低。是这个吗？,Looks like there's a fair bit of Oriron. Is this it?,Орирона в нем немало. Это он?
 line-650,妮芙,应该是的......,I think so...,Должно быть...
 line-652,妮芙,（小声）可埃米不是说探测装置会响的吗，怎么还没动静？,(*whispers*) But Ermi said the detector would sound an alarm. Why is it quiet?,"(шёпотом) Но Эми говорила, что устройство должно запищать, почему молчит?"
@@ -314,9 +314,9 @@ line-802,严肃的雇佣兵,那些小碴子我拾了不少，炼不出什么有�
 line-804,沉稳的女性,顾问老大，那这碴子能抵多少粮食和异铁？这该怎么算？,How does this work? How much food and Oriron can we get for the pieces?,"Советник, во сколько оцените крошки? Как считать?"
 line-806,妮芙,这个，我有主意......可以根据异铁的纯度来换算含量，不过刚才检测的时候被打断了，我要重新检测一下。,"Excuse me, I have an idea... the amount of Oriron can be calculated from the purity, but I'll need to take another measurement, since I got interrupted.","Есть идея... можно по чистоте Орирона. Но замер прервали, надо проверить ещё раз."
 line-807,妮芙,最好是取下一小块样本带回去检测。,It would be best if I could take a small sample.,Лучше взять образец.
-line-811,,珀耳疑惑地看向妮芙，接着点了点头。众人让开一条道，妮芙提着手提箱走到那块开裂的“铁疙瘩”之前。,"Pohl looks at Nymph with bewilderment in his eyes, but nods his head. The others give way for Nymph to take her peculiar hand-box to the cracked 'piece of iron'.","Пер удивленно посмотрел на Нив и кивнул. Толпа расступилась, Нив подошла к треснувшей «железяке»."
+line-811,,珀耳疑惑地看向妮芙，接着点了点头。众人让开一条道，妮芙提着手提箱走到那块开裂的“铁疙瘩”之前。,"Pohl looks at Nymph with bewilderment in his eyes, but nods his head. The others give way for Nymph to take her peculiar hand-box to the cracked 'piece of iron'.","Пер удивленно посмотрел на Нимф и кивнул. Толпа расступилась, Нимф подошла к треснувшей «железяке»."
 line-812,,她掏出一根形状奇特的短杖，用末端轻轻敲击表面，一块颜色灰暗的碎块便从中脱离滚落。,"She takes out a strange rod and knocks on the surface lightly. A small, dull-colored piece falls out from inside.","Она достала странный жезл, слегка ударила по поверхности, и серый кусок отвалился."
-line-815,,妮芙身侧的手提箱缓缓开启，将那灰暗的碎片吸入。在手提箱关闭的咔哒声中，屋内的所有人都不由自主地看向窗户。,"Nymph's box opens slowly, sucking the piece in. When the box closes, everyone in the room feels compelled to look to the window.","Кейс Нив открылся, всосав фрагмент. Звук закрывающегося замка заставил всех посмотреть в окно."
+line-815,,妮芙身侧的手提箱缓缓开启，将那灰暗的碎片吸入。在手提箱关闭的咔哒声中，屋内的所有人都不由自主地看向窗户。,"Nymph's box opens slowly, sucking the piece in. When the box closes, everyone in the room feels compelled to look to the window.","Кейс Нимф открылся, всосав фрагмент. Звук закрывающегося замка заставил всех посмотреть в окно."
 line-816,,窗外的天气依旧阴沉，光线却似乎变得更加刺眼，也更加温暖。,"The skies are still dark, but the light shining in seems to have gotten brighter and warmer.","Погода оставалась пасмурной, но свет стал ярче и теплее."
 line-818,妮芙,呼......完成了。,Whew... done.,Фух... сделано.
 line-824,珀耳,要粮还是要铁，和名字一起写到纸上。三天之后，你们知道去哪儿找我。,"Write your choice of supplies and your name on the paper, and come back in three days. You know where to find me.","Еду или железо — напишите на бумаге с именами. Через три дня знаете, где найти."
@@ -326,7 +326,7 @@ line-828,严肃的雇佣兵,顾问老大，我们都按您的要求写在纸上�
 line-830,珀耳,没其他事了吧？那就散了，各自回去过日子去......,"Anything else? Alright, you can get back to your own lives now.","Дел больше нет? Расходитесь, живите свою жизнь..."
 line-846,妮芙,顾问先生......多谢你，帮我解决了这么大一个麻烦。,"Thank you so much, Consultant. You're really a huge help.","Советник... спасибо, что решили проблему."
 line-848,珀耳,嗐......没多大事。那位巫妖小姐也算和我有缘，举手之劳嘛。,"Ah, it's nothing. I've crossed paths with that Lich lady before, after all. It's the least I could do.","Да ерунда... Та мисс-лич тоже мне не чужая, мелочь же."
-line-850,珀耳,还有，你还是叫我珀耳吧......妮芙小姐。,And please... call me Pohl.,И зови меня Пер... мисс Нив.
+line-850,珀耳,还有，你还是叫我珀耳吧......妮芙小姐。,And please... call me Pohl.,И зови меня Пер... мисс Нимф.
 line-852,妮芙,实在没想到......原来传说中的顾问，居然这么......年轻。,I didn't expect the legendary Consultant to be so... young.,Не думала... что легендарный Советник так... молод.
 line-854,妮芙,不过，珀耳先生......你刚才为了替我解围，答应给这里的居民物资——你真的拿得出这么多粮食和异铁吗？,"But the supplies that you promised the people here, to get me out of that jam—do you really have so much food and Oriron in stock?","Мистер Пер... чтобы мне помочь, вы пообещали ресурсы жителям — неужели правда можете достать столько еды и Орирона?"
 line-856,珀耳,这些年还是攒了一点的，可能，或许不太够？果然还是得先下手去多捡一点烟花碴子......,"Maybe? I've stocked up a bit over the years. Not sure if it's enough, though... maybe I should get a head start on picking up the firework pieces...","Копил годами, может... может, не хватит? Придется идти собирать крошки от фейерверков..."

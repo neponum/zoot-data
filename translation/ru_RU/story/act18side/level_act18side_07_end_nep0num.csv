@@ -8,7 +8,7 @@ char-1,格特鲁德,格特鲁德,Gertrude,Гертруда
 char-2,黑键,黑键,Ebenholz,Эбенхольц
 char-3,车尔尼,车尔尼,Czerny,Черни
 char-4,别格勒,别格勒,Biegler,Беглер
-char-5,芙蓉,芙蓉,Hibiscus,Гибискус
+char-5,芙蓉,芙蓉,Hibiscus,Хибискус
 char-6,爷爷,爷爷,Grandpa,Дедушка
 char-7,白垩,白垩,Kreide,Белый мел
 ,,,,
@@ -75,7 +75,7 @@ line-203,别格勒,很遗憾，那是属于莱塔尼亚的机密，我不可能�
 line-205,芙蓉,这不是耍赖吗！,You're just wishing it out of existence!,Это же просто жульничество!
 line-207,别格勒,这片大地上不尽如人意的事情多着呢，小姐。,"There's a lot in these lands that doesn't go the way you want it, Fräulein.","На этой земле много вещей, которые нас не устраивают, мисс."
 line-209,芙蓉,但是......！,But...!,Но...!
-line-211,黑键,算了，芙蓉。,"Let it go, Hibiscus.","Забудь, Гибискус."
+line-211,黑键,算了，芙蓉。,"Let it go, Hibiscus.","Забудь, Хибискус."
 line-212,黑键,他的意思很明确了，我们的发现不足以给斯特罗洛伯爵定罪。,He's made his point very clear. Our discoveries aren't enough to convict Gräfin Strollo.,Его позиция ясна: наших находок недостаточно для обвинения графини Строло.
 line-213,黑键,而他出现，只是因为他找到了别的给斯特罗洛伯爵定罪的证据。,And he only showed himself because he found other evidence to do so.,"И он появился здесь только потому, что нашел иные улики."
 line-214,黑键,我甚至应该感谢你愿意在我的大吼大叫下出现，对吧，别格勒，我亲爱的密探先生？,"I should even be thanking you for deigning to show up in the wake of my hissy fit. Isn't that right, Biegler, my dear spy?","Мне даже стоит поблагодарить тебя за то, что ты явился на мой шум, так ведь, Беглер, мой дорогой мистер-шпион?"
@@ -112,7 +112,7 @@ line-289,芙蓉,......,......,...
 line-291,黑键,你不说话，因为你知道，白垩大概率挺不过去。,You won't say. Because you know Kreide isn't likely to make it there.,"Ты молчишь, потому что знаешь: Белый, скорее всего, не дотянет."
 line-293,芙蓉,可就算格特鲁德说的是真的，你难道打算牺牲自己去做这件事吗？,"But even if what Gertrude says is true, are you really going to sacrifice yourself to do this?","Но даже если Гертруда сказала правду, ты что, собрался жертвовать собой ради этого?"
 line-295,黑键,只要我做得到，为什么不？,"As long as I can do it, why shouldn't I?","Если это в моих силах, почему нет?"
-line-298,,芙蓉愣了一下。,"Hibiscus stares, blank, for a spell.",Гибискус опешила.
+line-298,,芙蓉愣了一下。,"Hibiscus stares, blank, for a spell.",Хибискус опешила.
 line-299,,面前的青年，眼神和一开始相遇时截然不同。,"The look in his eyes now, compared to when she first met this young man—the difference is like black and white.",Взгляд молодого человека перед ней сильно изменился с момента их первой встречи.
 line-300,,他是认真的，她想。,"He's serious, she thinks.","Он говорит серьезно, подумала она."
 line-302,芙蓉,好。,Fine.,Хорошо.
@@ -133,7 +133,7 @@ line-336,爷爷,所以我从他那里偷来了。,Which is why I filched it from
 line-338,爷爷,如果这样能救白垩，这种早该见鬼去的计划给人看又有什么关系！,"If I can save Kreide, then the hell does it matter if anyone's shown this damned plan?! And it's a long-overdue damning if you ask me!","Если это поможет спасти Белого, то какая разница, кто увидит этот проклятый план!"
 line-340,爷爷,咳咳，咳咳。,"*cough* *cough*, *cough* *cough*.","Кх-кх, кх-кх."
 line-342,芙蓉,您、您别激动，您还很虚弱......,"C—Calm down, you're still very weak...","Не... не волнуйтесь, вы очень слабы..."
-line-344,车尔尼,计划书我来看，芙蓉，你把老人家扶下去休息。,"Let me see the plan papers, Hibiscus. You take this old fellow somewhere to rest.","План я изучу. Гибискус, помоги старику прилечь отдохнуть."
+line-344,车尔尼,计划书我来看，芙蓉，你把老人家扶下去休息。,"Let me see the plan papers, Hibiscus. You take this old fellow somewhere to rest.","План я изучу. Хибискус, помоги старику прилечь отдохнуть."
 line-346,芙蓉,......我知道了。,I will.,...Поняла.
 line-358,芙蓉,......老先生，白垩他，知道吗？,Sir... does Kreide—does he know?,"...Старик, а Белый... он знает?"
 line-360,爷爷,我没有告诉过他，但他很聪明，隐隐约约肯定猜到了吧。,"I never told him, but he's very smart. I'm sure he has a vague guess.","Я не говорил ему, но он умен, наверняка смутно догадывается."
@@ -390,7 +390,7 @@ line-857,白垩,我们去休息吧，黑键。,"Let's go get some rest, Ebenholz
 line-859,黑键,但是——,But––,Но...
 line-861,白垩,这里已经不需要我们了。,We don't need to be here anymore.,Здесь мы больше не нужны.
 line-862,白垩,我们要做的，是养精蓄锐，等待车尔尼先生写好新曲。,What we need to do is rest up and wait for Herr Czerny to finish his new piece.,"Нам нужно набраться сил в ожидании того, как мистер Черни напишет новую мелодию."
-line-864,黑键,......芙蓉，他就麻烦你照顾了。,"Hibiscus, take care of him.","...Гибискус, позаботься о нем."
+line-864,黑键,......芙蓉，他就麻烦你照顾了。,"Hibiscus, take care of him.","...Хибискус, позаботься о нем."
 line-866,芙蓉,......我至少不会让他比我先倒下。去吧。,"At the very least, I won't let him collapse before me. Now go.",...Я хотя бы не дам ему упасть раньше меня. Иди.
 line-877,,车尔尼的敌人不是巫王。,Czerny's enemy is not the Witch King.,Враг Черни — не Король-колдун.
 line-878,,纵使巫王犯下了累累罪行，纵使他也唾弃巫王，他却不得不承认，音乐本身无关善恶。,"Even though the Witch King's offenses were heinously profuse, even though he disdains that monarch, he is still forced to concede that music itself stands unrelated to good or evil.","Пусть Король-колдун совершил множество преступлений, пусть он сам презирает его, но он вынужден признать: музыка вне добра и зла."
@@ -400,7 +400,7 @@ line-883,,他开始演奏。,He begins to perform.,Он начал играть.
 line-884,,他的脚下出现平台，平台托着他不断上升，穿破云端。,"Beneath his feet appears a platform. It brings him up in unbroken ascent, up through the clouds.","Под его ногами возникла платформа, она поднимала его выше, пронзая облака."
 line-885,,即使高墙依然看不到尽头，他却已然不再在乎。,"Though still no end to the wall can be seen, he no longer cares.","Даже если стене не было видно конца, ему было уже всё равно."
 line-886,,即使他能感觉到汹涌的力量在自己的体内激荡，让他忍不住又咳出了几口血。,"Even though he can feel the turbulent power dash about his body, and he cannot hold back further coughs of blood.","Даже если он чувствовал, как бурлящая сила клокочет внутри, заставляя его выплевывать ещё больше крови."
-line-887,,在一旁的芙蓉甚至产生了错觉——,"Hibiscus, to one side, is even given the illusion—",Гибискус даже показалось —
+line-887,,在一旁的芙蓉甚至产生了错觉——,"Hibiscus, to one side, is even given the illusion—",Хибискус даже показалось —
 line-888,,她仿佛看到了车尔尼的生命在飞速流逝，但同时，他写下的音符却仿佛在咆哮着：,"She can almost see Czerny's life flying by in accelerando, but at the same time, the score he writes rages:","словно жизнь Черни стремительно угасает, но в то же время написанные им ноты как будто кричат:"
 line-889,,拿去吧，都拿去吧！把他的一切都拿去吧！,"Take it, take it all! Take everything of him!",Забирайте! Забирайте всё! Забирайте его жизнь!
 line-890,,今天，就是车尔尼的死期！,Today marks the day of Czerny's death!,Сегодня — день смерти Черни!

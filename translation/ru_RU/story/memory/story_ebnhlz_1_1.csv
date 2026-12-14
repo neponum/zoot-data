@@ -8,7 +8,7 @@ char-1,冷漠的贵族,冷漠的贵族,Aloof Noble,Холодный дворян
 char-2,黑键,黑键,Ebenholz,Эбенхольц
 char-3,悲伤的感染者,悲伤的感染者,Despondent Infected,Скорбящий инфицированный
 char-4,便衣警卫,便衣警卫,Plainclothes Guard,Охранник в штатском
-char-5,芙蓉,芙蓉,Hibiscus,Гибискус
+char-5,芙蓉,芙蓉,Hibiscus,Хибискус
 char-6,车尔尼,车尔尼,Czerny,Черни
 char-7,白垩,白垩,Kreide,Крайде
 char-8,丧气的感染者,丧气的感染者,Dispirited Infected,Унылый инфицированный
@@ -55,7 +55,7 @@ line-117,黑键,……,......,...
 line-119,悲伤的感染者,……,......,...
 line-120,悲伤的感染者,对了，车尔尼先生明天就要离开夕照区了，您去看看他吗？,"Oh, right, Herr Czerny is leaving the Afterglow tomorrow. Would you like to go see him?","Кстати, господин Черни завтра уезжает из Закатного квартала. Вы не хотите его навестить?"
 line-122,黑键,他？离开夕照区？,Czerny? Leaving the Afterglow?,Он? Уезжает из квартала?
-line-124,悲伤的感染者,您不知道？他状况不太好，芙蓉要带他去罗德岛治病。,"You didn't know? He's not doing well, so Hibiscus wants to take him to Rhodes Island for treatment.","Вы не знали? Ему плохо, Гибискус везёт его на Родос лечиться."
+line-124,悲伤的感染者,您不知道？他状况不太好，芙蓉要带他去罗德岛治病。,"You didn't know? He's not doing well, so Hibiscus wants to take him to Rhodes Island for treatment.","Вы не знали? Ему плохо, Хибискус везёт его на Родос лечиться."
 line-126,黑键,多谢你的消息，我这就去找他。,Thanks for telling me. I'll go to him right away.,"Спасибо, что сказал. Я сейчас же пойду к нему."
 line-128,黑键,还有……节哀。,And... my condolences.,И... примите мои соболезнования.
 line-130,悲伤的感染者,谢谢您的仁慈……,Thank you for your kindness...,Благодарю за вашу доброту...
@@ -66,7 +66,7 @@ line-137,冷漠的贵族,您以为自己没在给那个感染者添麻烦？如�
 line-139,黑键,……,......,...
 line-152,芙蓉,黑键？！,Ebenholz?!,Эбенхольц?!
 line-154,芙蓉,这段时间你去哪儿了，我和车尔尼先生担心你担心得要死——,Where've you been all this time? Mr. Czerny and I have been worried half to death about you––,Где ты пропадал? Мы с господином Черни волновались до смерти —
-line-156,车尔尼,芙蓉，不用问他。,"Don't waste your breath, Hibiscus.","Не спрашивай его, Гибискус."
+line-156,车尔尼,芙蓉，不用问他。,"Don't waste your breath, Hibiscus.","Не спрашивай его, Хибискус."
 line-159,,车尔尼朝黑键身后努了努嘴，站在黑键身后的贵族纹丝不动。,"Czerny frowns at the figure standing behind Ebenholz. The noble remains there, motionless.","Черни кивнул на то, что стояло за Эбенхольцем. Дворянин за его спиной не шевельнулся."
 line-161,黑键,我听说车尔尼要去罗德岛。,I heard Czerny was going to leave the Afterglow.,"Я слышал, Черни едет на Родос."
 line-163,芙蓉,是的。,It's true.,Да.
@@ -77,9 +77,9 @@ line-171,车尔尼,没什么，既然你问到了，我正好也想听听你被�
 line-173,冷漠的贵族,无礼的平民，请注意你的措辞。,"Watch your mouth, uncouth peasant.","Грубый простолюдин, следи за языком."
 line-175,车尔尼,……我会注意的，所以我们可以接着说话了吗，高尚的贵族大人？,"...I'll keep that in mind. Now, might we continue our conversation, o highest of noble lords?","...Буду следить. Так мы можем продолжить, ваша светлость?"
 line-177,车尔尼,总之，我有三方面的理由离开夕照区。,"Now then, I'm leaving the Afterglow for three reasons.","Итак, у меня три причины уехать из Закатного квартала."
-line-178,车尔尼,第一，我的身体状况确实不太好，芙蓉说得没错，我的生命仍有延续的可能，我不应该轻易放弃未来的可能性。,"First, my body is in bad shape. Hibiscus was right - my life isn't forfeited yet, and I shouldn't give up my hope for a future just yet.","Во-первых, со мной вправду не всё хорошо. Гибискус права: моя жизнь ещё не кончена, и я не должен так легко отказываться от будущего."
+line-178,车尔尼,第一，我的身体状况确实不太好，芙蓉说得没错，我的生命仍有延续的可能，我不应该轻易放弃未来的可能性。,"First, my body is in bad shape. Hibiscus was right - my life isn't forfeited yet, and I shouldn't give up my hope for a future just yet.","Во-первых, со мной вправду не всё хорошо. Хибискус права: моя жизнь ещё не кончена, и я не должен так легко отказываться от будущего."
 line-180,黑键,我真想把这句话录下来，这真是那个呕血作曲的车尔尼说的？,Is this the same Czerny who used to compose until he vomited blood? Those are some words worth recording.,"Надо было это записать. Неужто это тот Черни, что сочинял музыку, надрываясь до крови?"
-line-182,车尔尼,我也觉得这话和自己不相称。主要责任在芙蓉，她一直给我灌输这些东西。,"I don't think those words are very much like me either. Hibiscus is primarily to blame, as she has been forcing these ideas upon me.",Мне самому эти слова не к лицу. Винить стоит Гибискус — это она всё время вбивала их мне в голову.
+line-182,车尔尼,我也觉得这话和自己不相称。主要责任在芙蓉，她一直给我灌输这些东西。,"I don't think those words are very much like me either. Hibiscus is primarily to blame, as she has been forcing these ideas upon me.",Мне самому эти слова не к лицу. Винить стоит Хибискус — это она всё время вбивала их мне в голову.
 line-184,车尔尼,第二，在现在的夕照区，我什么都干不了。,"Second, I can no longer do anything for the Afterglow as it is now.","Во-вторых, сейчас в Закатном квартале я ничего не могу сделать."
 line-186,黑键,什么都干不了？,What do you mean by that?,Ничего не можешь?
 line-188,车尔尼,市议会已经接管了整个夕照区，他们……,The Stadtrat has taken over the entire district. They...,Городской совет взял под контроль весь квартал. Они...
@@ -121,7 +121,7 @@ line-254,黑键,这么厉害的人，为什么要为了我想办法？,Why would
 line-256,芙蓉,别妄自菲薄。,Don't sell yourself short.,Не принижай себя.
 line-257,芙蓉,如果被卷入这场阴谋的不是你，而是另一个人，我不敢想现在的维谢海姆是什么样。,"If you weren't the focus of this whole mess, if it was someone else, I can't even imagine what would have become of Vyseheim.","Если бы в эту историю был втянут кто-то другой, а не ты, я боюсь представить, что стало бы с Висхеймом."
 line-258,芙蓉,你醒悟了，战斗了，最重要的是，那么多人……包括我自己，如果没有你，都是活不下来的。,"You saw the truth. You stood up to fight. And most importantly, many people... myself included, would have died without your efforts.","Ты прозрел, ты сражался, а главное — столько людей, и я в том числе, не выжили бы без тебя."
-line-260,黑键,谢谢，真的很感谢你的心意，芙蓉，但——,"Thank you. I truly appreciate your kindness, Hibiscus, but––","Спасибо. Правда спасибо за твою доброту, Гибискус, но —"
+line-260,黑键,谢谢，真的很感谢你的心意，芙蓉，但——,"Thank you. I truly appreciate your kindness, Hibiscus, but––","Спасибо. Правда спасибо за твою доброту, Хибискус, но —"
 line-262,芙蓉,等到你的事告一段落，在那之后，你也一起来罗德岛吧。,"After your situation settles down, you should come with us to Rhodes Island too.","Когда всё с тобой уладится, приходи с нами на Родос."
 line-264,黑键,我？去罗德岛？,Me? Go to Rhodes Island?,Я? На Родос?
 line-266,芙蓉,别忘了，你现在也是感染者，和我、和车尔尼先生一样需要治疗。,"Don't forget, you're Infected now. You'll need treatment, just like me and Mr. Czerny.",Не забудь: ты теперь тоже инфицированный. Тебе нужно лечение — как мне и господину Черни.
@@ -144,10 +144,10 @@ line-308,,结晶迅速覆盖白垩全身，它们化为铠甲，变作乐器。,
 line-309,,顷刻间，能够被称作白垩的存在已经消失了，取而代之的，是——,"In a heartbeat, the being once known as Kreide is swallowed up, and in his place stands...","В одно мгновение то, что можно было назвать Крайде, исчезло. На его месте —"
 line-325,黑键,（急促的呼吸）,(Breathes raggedly),(Частое дыхание)
 line-327,黑键,我……又昏过去了？,I... passed out again?,Я... снова потерял сознание?
-line-329,黑键,芙蓉，芙蓉？,Hibiscus? Hibiscus!,Гибискус? Гибискус!
+line-329,黑键,芙蓉，芙蓉？,Hibiscus? Hibiscus!,Хибискус? Хибискус!
 line-332,黑键,车尔尼、乌尔苏拉？你们在哪？,Czerny? Ursula? Where are you?,Черни? Урсула? Где вы?
 line-334,冷漠的贵族,乌提卡伯爵阁下，您醒了。,"You're awake, Graf Urtica?","Вы проснулись, ваша светлость граф?"
-line-336,黑键,芙蓉呢？车尔尼呢？,Where's Hibiscus? And Czerny?,Где Гибискус? Где Черни?
+line-336,黑键,芙蓉呢？车尔尼呢？,Where's Hibiscus? And Czerny?,Где Хибискус? Где Черни?
 line-338,冷漠的贵族,那位平民和他的佣人已经被请出这里，那位萨卡兹女士也一样。,"That commoner and his servant have been taken away, along with the Sarkaz woman.","Того простолюдина и его слугу попросили выйти, равно как и эту женщину-сарказа."
 line-340,黑键,可这是车尔尼的家！！,But this is Czerny's house!!,Но это же дом Черни!!
 line-342,冷漠的贵族,是“蒙女皇陛下恩典，替他遮风挡雨的家”。,"Nay, it is 'a house that shelters them from the wind and rain, by the grace of Their Majesties.'","Это «дом, укрывающий его от ветра и дождя по милости Её Величества»."
@@ -313,7 +313,7 @@ line-747,车尔尼,我替整个夕照区感谢你，但现在请你赶快停下�
 line-749,黑键,多谢关心，但我不会停的。,"I appreciate the concern, but I'm not going to stop.","Спасибо, но я не остановлюсь."
 line-751,黑键,今天是我的专场，我禁止你现在来抢我的风头！,"This is my performance, and I'm not letting you steal my spotlight!","Сегодня мой концерт, и я запрещаю тебе перехватывать у меня внимание!"
 line-753,芙蓉,黑键，别冲动！,"Calm down and think this through, Ebenholz!","Эбенхольц, не горячись!"
-line-755,黑键,芙蓉，你误会了。,"You misunderstand me, Hibiscus.","Гибискус, ты не поняла."
+line-755,黑键,芙蓉，你误会了。,"You misunderstand me, Hibiscus.","Хибискус, ты не поняла."
 line-757,黑键,你不是提醒我不要忘记白垩的话吗？多亏你的提醒，我想起来了。,Didn't you remind me not to forget Kreide's words? It's thanks to you that I finally remembered.,Разве не ты напомнила мне не забывать слова Крайде? Благодаря тебе я вспомнил.
 line-759,黑键,命运是如此不公，而我之前太过沉溺于悲伤，我甚至忘记了反抗。,"Fate is cruel and unjust, but I was so stricken by grief that I forgot to fight back.","Судьба так несправедлива, а я слишком долго утопал в горе и забыл, что надо бороться."
 line-761,黑键,但我现在想起来了。,"But now, I've remembered.",Но теперь я вспомнил.
