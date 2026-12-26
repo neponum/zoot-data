@@ -4,35 +4,35 @@ __language__,,Language,en_US,ru_RU
 __episode__,,Episode ID,,sandbox1
 __chapter__,,Chapter Name,activities/sandbox1/level_sandbox1_tr02,
 ,,,,
-line-9,,伐木完成后还需要周围的干员背负起掉落的木材才能完成采集。,,
-line-10,,每位干员能背负的资源数量取决于自身的<@tu.kw>阻挡数</>。,,
-line-13,,"[Tutorial(waitForSignal=""put_down"", dialogHead=""$avatar_zumama"", animStyle=""Drag"", \",,
-line-14,,"startX=-611, startY=61, startAnchor=""BottomRight"", endAnchor=""Center"", endX=-110, endY=50)] \",,
-line-15,,先把干员部署在树木周围，伐木的同时为搬运木材做准备吧。,,
-line-19,,"[Tutorial(waitForSignal=""select_direction"", dialogHead=""$avatar_zumama"", animStyle=""Drag"", \",,
-line-20,,"startX=-12, startY=47, endX=-14, endY=230)] \",,
-line-21,,<@tu.kw>向上</>部署！,,
-line-27,,"[Tutorial(focusX=-46, focusY=136, focusWidth=94, focusHeight=82, anchor=""Center"",\",,
-line-28,,"animStyle=""Highlight"", focusStyle=""HighlightCircle"", black=0.5, \",,
-line-29,,"protectTime=0.5, dialogHead=""$avatar_zumama"", dialogX=""$f_lower_dialog_pos_x"", dialogY=""$f_lower_dialog_pos_y"")] \",,
-line-30,,伐木完成后，在树木周围的干员将会自动背负起木材。,,
-line-31,,\,,
-line-32,,只要背负起了资源，干员无论是撤退还是被击倒，资源都会被成功搬运回来。,,
-line-33,,\,,
-line-34,,另外，在战斗结束时，在场的所有干员背负着的资源也会被统一收集起来。,,
-line-35,,\,,
-line-36,,现在，试着撤回已经背负了木材的干员吧。,,
-line-39,,"[Tutorial(protectTime=0.5, tileY=3, tileX=2, waitForSignal=""char_info"", \",,
-line-40,,"animStyle=""Click"", focusStyle=""HighlightCircle"", black=""$f_tut_black"", focusWidth=100, focusHeight=100,)]",,
-line-44,,"[Tutorial(focusX=-77, focusY=142, focusWidth=96, focusHeight=73, waitForSignal=""withdraw"", \",,
-line-45,,"animStyle=""Click"", focusStyle=""HighlightCircle"", black=""$f_tut_black"")]",,
-line-47,,这样一来就成功采集到木材了。,,
-line-48,,每个资源点都有一定量的资源，直到全部采集完毕，资源点才会消失。,,
-line-49,,"[Tutorial(focusX=-14, focusY=-34, focusWidth=255, focusHeight=49, anchor=""Top"", \",,
-line-50,,"animStyle=""Highlight"", focusStyle=""HighlightRect"", black=0.5, \",,
-line-51,,"protectTime=0.5, dialogHead=""$avatar_zumama"", dialogX=""$f_lower_dialog_pos_x"", dialogY=""$f_lower_dialog_pos_y"")] \",,
-line-52,,在野外不宜长时间作战，你们应当抓紧时间，尽量多采集木材。,,
-line-58,,\,,
-line-59,,……总会有意想不到的到访者来打搅我们的工作。,,
-line-60,,\,,
-line-61,,你们继续采集木材，敌人就交给我吧。,,
+line-9,,伐木完成后还需要周围的干员背负起掉落的木材才能完成采集。,,"После рубки нужно, чтобы находившиеся рядом оперативники подняли выпавшую древесину — только тогда сбор будет завершён."
+line-10,,每位干员能背负的资源数量取决于自身的<@tu.kw>阻挡数</>。,,"Количество ресурсов, которое может нести каждый оперативник, зависит от его <@tu.kw>числа блокировки</>."
+line-13,,"[Tutorial(waitForSignal=""put_down"", dialogHead=""$avatar_zumama"", animStyle=""Drag"", \",,"[Tutorial(waitForSignal=""put_down"", dialogHead=""$avatar_zumama"", animStyle=""Drag"", \"
+line-14,,"startX=-611, startY=61, startAnchor=""BottomRight"", endAnchor=""Center"", endX=-110, endY=50)] \",,"startX=-611, startY=61, startAnchor=""BottomRight"", endAnchor=""Center"", endX=-110, endY=50)] \"
+line-15,,先把干员部署在树木周围，伐木的同时为搬运木材做准备吧。,,Сначала разместите оперативников вокруг деревьев: они будут рубить лес и одновременно готовиться к переноске древесины.
+line-19,,"[Tutorial(waitForSignal=""select_direction"", dialogHead=""$avatar_zumama"", animStyle=""Drag"", \",,"[Tutorial(waitForSignal=""select_direction"", dialogHead=""$avatar_zumama"", animStyle=""Drag"", \"
+line-20,,"startX=-12, startY=47, endX=-14, endY=230)] \",,"startX=-12, startY=47, endX=-14, endY=230)] \"
+line-21,,<@tu.kw>向上</>部署！,,<@tu.kw>Вверх</> — разместить!
+line-27,,"[Tutorial(focusX=-46, focusY=136, focusWidth=94, focusHeight=82, anchor=""Center"",\",,"[Tutorial(focusX=-46, focusY=136, focusWidth=94, focusHeight=82, anchor=""Center"",\"
+line-28,,"animStyle=""Highlight"", focusStyle=""HighlightCircle"", black=0.5, \",,"animStyle=""Highlight"", focusStyle=""HighlightCircle"", black=0.5, \"
+line-29,,"protectTime=0.5, dialogHead=""$avatar_zumama"", dialogX=""$f_lower_dialog_pos_x"", dialogY=""$f_lower_dialog_pos_y"")] \",,"protectTime=0.5, dialogHead=""$avatar_zumama"", dialogX=""$f_lower_dialog_pos_x"", dialogY=""$f_lower_dialog_pos_y"")] \"
+line-30,,伐木完成后，在树木周围的干员将会自动背负起木材。,,После рубки оперативники рядом с деревьями автоматически подберут и понесут древесину.
+line-31,,\,,\
+line-32,,只要背负起了资源，干员无论是撤退还是被击倒，资源都会被成功搬运回来。,,"Как только ресурсы подняты, оперативник может отступить или быть повержен — ресурсы всё равно будут успешно доставлены назад."
+line-33,,\,,\
+line-34,,另外，在战斗结束时，在场的所有干员背负着的资源也会被统一收集起来。,,"Кроме того, по окончании боя все ресурсы, которые несут присутствующие на поле оперативники, будут собраны вместе."
+line-35,,\,,\
+line-36,,现在，试着撤回已经背负了木材的干员吧。,,"А теперь попробуйте отвести оперативника, который уже несёт древесину."
+line-39,,"[Tutorial(protectTime=0.5, tileY=3, tileX=2, waitForSignal=""char_info"", \",,"[Tutorial(protectTime=0.5, tileY=3, tileX=2, waitForSignal=""char_info"", \"
+line-40,,"animStyle=""Click"", focusStyle=""HighlightCircle"", black=""$f_tut_black"", focusWidth=100, focusHeight=100,)]",,"animStyle=""Click"", focusStyle=""HighlightCircle"", black=""$f_tut_black"", focusWidth=100, focusHeight=100,)]"
+line-44,,"[Tutorial(focusX=-77, focusY=142, focusWidth=96, focusHeight=73, waitForSignal=""withdraw"", \",,"[Tutorial(focusX=-77, focusY=142, focusWidth=96, focusHeight=73, waitForSignal=""withdraw"", \"
+line-45,,"animStyle=""Click"", focusStyle=""HighlightCircle"", black=""$f_tut_black"")]",,"animStyle=""Click"", focusStyle=""HighlightCircle"", black=""$f_tut_black"")]"
+line-47,,这样一来就成功采集到木材了。,,Вот так древесина и добывается.
+line-48,,每个资源点都有一定量的资源，直到全部采集完毕，资源点才会消失。,,"В каждом источнике ресурсов есть определённый запас: он исчезнет только после того, как всё будет собрано."
+line-49,,"[Tutorial(focusX=-14, focusY=-34, focusWidth=255, focusHeight=49, anchor=""Top"", \",,"[Tutorial(focusX=-14, focusY=-34, focusWidth=255, focusHeight=49, anchor=""Top"", \"
+line-50,,"animStyle=""Highlight"", focusStyle=""HighlightRect"", black=0.5, \",,"animStyle=""Highlight"", focusStyle=""HighlightRect"", black=0.5, \"
+line-51,,"protectTime=0.5, dialogHead=""$avatar_zumama"", dialogX=""$f_lower_dialog_pos_x"", dialogY=""$f_lower_dialog_pos_y"")] \",,"protectTime=0.5, dialogHead=""$avatar_zumama"", dialogX=""$f_lower_dialog_pos_x"", dialogY=""$f_lower_dialog_pos_y"")] \"
+line-52,,在野外不宜长时间作战，你们应当抓紧时间，尽量多采集木材。,,В диких краях не стоит задерживаться в бою надолго — поторапливайтесь и соберите как можно больше древесины.
+line-58,,\,,\
+line-59,,……总会有意想不到的到访者来打搅我们的工作。,,"...Всегда найдётся незваный гость, который помешает нашей работе."
+line-60,,\,,\
+line-61,,你们继续采集木材，敌人就交给我吧。,,"Продолжайте собирать древесину, а врагов оставьте мне."
