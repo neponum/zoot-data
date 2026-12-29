@@ -5,7 +5,7 @@ __episode__,,Episode ID,,act11d0
 __chapter__,,Chapter Name,activities/act11d0/level_act11d0_05_beg,冬灵挽歌
 ,,,,
 char-1,亚叶,亚叶,Folinic,Фолиник
-char-2,铃兰,铃兰,Suzuran,Сузуран
+char-2,铃兰,铃兰,Suzuran,Судзуран
 char-3,塞弗林,塞弗林,Severin,Северин
 char-4,镇民,镇民,Townsfolk,Горожанин
 char-5,塔佳娜,塔佳娜,Tatjana,Татьяна
@@ -23,7 +23,7 @@ line-31,亚叶,沃伦姆德有这样的习俗吗？,Is this a Wolumonde traditio
 line-33,铃兰,呃......亚叶姐姐，你听得懂歌词吗？,"Um... Miss Folinic, do you understand the lyrics?","Э-э... Мисс Фолиник, вы понимаете слова?"
 line-35,亚叶,不......但这是莱塔尼亚语吗？现代的莱塔尼亚语可没有这么晦涩的发音......,No... is that the Leithanian tongue? It doesn't sound like modern Leithanian pronunciation...,Нет... это лейтанский язык? Не похоже на современное лейтанское произношение...
 line-37,铃兰,......但是，很好听。,But... it sounds nice.,...Но звучит очень красиво.
-line-38,铃兰,像是第一次在罗德岛舰桥上眺望大地那样，悠扬......古老......,It reminds me of looking out over the plains from the bridge of Rhodes Island for the very first time. It's melodious... ancient...,"Это напоминает мне, как я впервые смотрела на равнины с мостика Родос Айленда. Мелодичная... древняя..."
+line-38,铃兰,像是第一次在罗德岛舰桥上眺望大地那样，悠扬......古老......,It reminds me of looking out over the plains from the bridge of Rhodes Island for the very first time. It's melodious... ancient...,"Это напоминает мне, как я впервые смотрела на равнины с мостика Родоса. Мелодичная... древняя..."
 line-39,铃兰,这是......这的确是法术......和东国的某些古老技艺一样！,This is... also Arts... but the same kind as the ancient Arts of Higashi!,Это... тоже Искусства... прямо как древние Искусства Хигаши!
 line-54,塞弗林,把人找出来。,Find them.,Найдите их.
 line-56,镇民,明白，但是找出来之后呢？直接逮捕吗？,"Sure, but then what? Arrest them?","Я понимаю, но что произойдет после того, как мы их найдем? Арестовать на месте?"
@@ -34,14 +34,14 @@ line-64,铃兰,塞弗林长官！？这、这是要做什么？,Mr. Severin?! Wh
 line-66,塞弗林,......这是冬灵的歌谣，只在古老的祭典和葬礼上出现。,"It's a Winterwisp ballad, for rituals and funerals.","Это баллада Зимней дымки, для обрядов и похорон."
 line-67,塞弗林,冬灵人是挑拨感染者和非感染者矛盾，带领那些危险分子破坏城镇动力设施的罪魁祸首。,The Winterwisps are responsible for agitating Infected conflicts and leading the partisans to destroy our power plant.,"Это Зимняя дымка разжигает конфликты в городе, это они провели саботажников на нашу электростанцию."
 line-68,塞弗林,现在不是谈宽容的时候，我认为这是某种信号。,Now is not the time for leniency. They're trying to tell us something.,"Сейчас не время для снисходительности, я считаю, что это сигнал."
-line-69,塞弗林,他们不会无端暴露自己，肯定有其他人在暗中行动，而且多半都是术师，留个心眼。,They wouldn't tip their hand for no reason. There must be others out there in the shadows. Probably casters. Keep an eye out.,"Они не стали бы раскрывать карты без причины. В тени должны быть и другие. Скорее всего, заклинатели. Смотрите в оба."
+line-69,塞弗林,他们不会无端暴露自己，肯定有其他人在暗中行动，而且多半都是术师，留个心眼。,They wouldn't tip their hand for no reason. There must be others out there in the shadows. Probably casters. Keep an eye out.,"Они не стали бы раскрывать карты без причины. В тени должны быть и другие. Скорее всего, кастеры. Смотрите в оба."
 line-71,亚叶,——冬灵人到底指什么？,What exactly is a Winterwisp?,Так что же такое Зимняя дымка?
 line-73,塞弗林,本地的卡普里尼，在几百年前，他们才是这片群山的住民。,"Local Caprinae. They were the people of these mountains, centuries ago.","Местные Каприни, сотни лет назад именно они населяли эти горы."
 line-75,亚叶,然后呢？,What happened to them?,А дальше?
 line-77,塞弗林,......然后是沃伦姆德和冬灵人的冲突，就这样。,Wolumonde clashed with the Winterwisp. Nothing more.,"...А дальше — конфликт между Волумондом и Зимней дымкой, вот и всё."
 line-79,亚叶,不。不止如此。,No. There's more to it than that.,Нет. Дело не только в этом.
 line-80,亚叶,只是单纯的殖民问题的话，哥伦比亚，雷姆必拓，哪个国家都有过这样的历史。,"Columbia and Rim Billiton, pretty much every country has some kind of history of settler colonialism. There's another force at work here.","Колумбия, Рим Биллитон — почти у каждой страны есть какая-то история переселенческого колониализма. Здесь действует и другая сила."
-line-81,亚叶,能让你们想方设法避开话题的话，会这么简单吗？只是矛盾和冲突？,"You're just looking for a simple answer to dodge the question, aren't you? You'll just leave it as 'conflicts' and 'clashes?'","Вы просто ищете простой ответ, чтобы уйти от вопроса, да? Так и оставите всё как ""конфликт"" и ""столкновения""?"
+line-81,亚叶,能让你们想方设法避开话题的话，会这么简单吗？只是矛盾和冲突？,"You're just looking for a simple answer to dodge the question, aren't you? You'll just leave it as 'conflicts' and 'clashes?'","Вы просто ищете простой ответ, чтобы уйти от вопроса, да? Так и оставите всё как «конфликт» и «столкновения»?"
 line-83,塞弗林,......我不知道我该不该告诉你们，这的确超过了罗德岛有必要知道的范畴......,I'm not sure I should be talking about this with you. It goes beyond what Rhodes Island has a need to know...,"...Я не знаю, стоит ли вам рассказывать об этом, это выходит далеко за рамки того, что необходимо знать Родосу..."
 line-84,塞弗林,由一位宪兵把这些事情冠冕堂皇地告诉一家境外企业，这会让某些贵族十分地不高兴。,A Gendarmerie telling these things to a foreign enterprise will make certain aristocrats very unhappy.,"Если жандарм расскажет такое иностранной компании, некоторые аристократы будут очень недовольны."
 line-86,亚叶,贵族......？不高兴？？,You're... worried about unhappy aristocrats...?!,Аристократам...? Не понравится?!
@@ -80,7 +80,7 @@ line-152,塞弗林,......,......,...
 line-154,塞弗林,至于罗德岛的二位......你们，你们就按照自己觉得正确的想法去做吧。,As for you Rhodes Islanders... Do what you feel is right.,"А вы, гости с Родоса... Делайте, что считаете правильным."
 line-155,塞弗林,坦白说，我们没有空来盯着你们了。,"To be frank, I don't have time to keep an eye on you.","Честно говоря, мне некогда за вами присматривать."
 line-157,亚叶,我要求更多的情报——,I still need more information.,Мне всё ещё нужны сведения.
-line-159,铃兰,但、但我们应该先参与救援......很多无辜的人都被卷进来了......,B-but we should do what we can to help people first... A lot of innocent civilians are getting caught up in this mess...,"Н-но сначала надо помочь людям, чем можем... Слишком много невиных было втянуто..."
+line-159,铃兰,但、但我们应该先参与救援......很多无辜的人都被卷进来了......,B-but we should do what we can to help people first... A lot of innocent civilians are getting caught up in this mess...,"Н-но сначала надо помочь людям, чем можем... Слишком много невинных было втянуто..."
 line-161,亚叶,——我们会找到凶手的，在这之后。,We'll find the killer. That takes priority.,"—Мы найдём убийцу, но позже."
 line-163,塞弗林,......沃伦姆德一定会给罗德岛一个满意的答复。,"...I promise, Wolumonde will provide Rhodes Island with a satisfactory answer.","...Обещаю, Волумонд даст Родосу удовлетворительный ответ."
 line-165,亚叶,希望你们能信守承诺。,I hope you'll keep that promise.,"Надеюсь, вы сдержите обещание."
@@ -95,7 +95,7 @@ line-186,铃兰,......,......,...
 line-187,铃兰,亚叶姐姐，你真觉得找到那个凶手，我们就能解决问题吗？,"Miss Folinic, do you really think finding the killer will solve all our problems?","Мисс Фолиник, вы правда думаете, что поимка убийцы решит все наши проблемы?"
 line-189,亚叶,我——,I...,Я...
 line-191,铃兰,——亚叶姐姐，冷静一点。,"Try to stay calm, Miss Folinic.","Постарайтесь успокоиться, мисс Фолиник."
-line-193,亚叶,......铃兰？,...Suzuran?,...Сузуран?
+line-193,亚叶,......铃兰？,...Suzuran?,...Судзуран?
 line-195,铃兰,亚叶姐姐也清楚......现在大家都在气头上，都不太清醒。,You know... everyone is burning with rage right now. Nobody has a clear head.,"Знаете... сейчас все на взводе, никто не мыслит ясно."
 line-196,铃兰,我觉得......虽然只是我的感觉，但我的感觉很准的！,"I think... it's just my gut feeling, but my intuition is usually pretty accurate!","Мне кажется... это просто чутьё, но чутьё меня обычно не подводит!"
 line-197,铃兰,我觉得也许......有什么更糟糕的事情已经开始发生了。那种，说不出对错的事情......,I think maybe... something even worse is starting to happen. The kind of thing that you can't be sure if it's right or wrong...,"Я чувствую, что возможно... что-то гораздо более ужасное уже начало происходить. Такое, где нельзя сказать, кто прав, а кто виноват..."

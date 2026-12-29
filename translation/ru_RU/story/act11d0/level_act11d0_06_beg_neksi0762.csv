@@ -11,7 +11,7 @@ char-4,断崖,断崖,Ayerscarpe,Айерскарп
 char-5,亚叶,亚叶,Folinic,Фолиник
 char-6,镇民,镇民,Townsfolk,Горожанин
 char-7,塞弗林,塞弗林,Severin,Северин
-char-8,铃兰,铃兰,Suzuran,Сузуран
+char-8,铃兰,铃兰,Suzuran,Судзуран
 ,,,,
 line-7,塔佳娜,唔......,Nng...,Н-нгх...
 line-8,塔佳娜,这里是......,Where am I...?,Где я...?
@@ -25,7 +25,7 @@ line-25,灰喉,......你醒了。,You're awake.,...Ты очнулась.
 line-28,塔佳娜,咿呀——！？,Aaah?!,А-а-а?!
 line-30,灰喉,......别这么紧张。,Calm down.,...Не нужно так нервничать.
 line-32,塔佳娜,啊、抱歉！突然被吓了一跳——,"Oh, sorry! You startled me.","Ах, простите! Я так испугалась —"
-line-33,塔佳娜,欸？您、您是？我记得，您也是罗德岛的——,Huh? You... I know you. You're from Rhodes Island.,"Э? Вы... я вас помню, вы тоже из «Родос Айленд» —"
+line-33,塔佳娜,欸？您、您是？我记得，您也是罗德岛的——,Huh? You... I know you. You're from Rhodes Island.,"Э? Вы... я вас помню, вы тоже из «Родос» —"
 line-35,灰喉,干员，灰喉。,"GreyThroat, Operator.","Грейтроут, оператор."
 line-36,灰喉,小声点，这附近的叛乱者都被解决掉了。,Keep your voice down. We took care of the rebels in this area.,"Тише, с повстанцами поблизости было покончено."
 line-38,塔佳娜,解决......,Took care of them...?,Покончено...?
@@ -94,11 +94,11 @@ line-178,灰喉,抱歉，我没陪在她身边......,I'm sorry. I'm sorry I wasn
 line-180,亚叶,不......唉，只是为了让自己好受点还要为难你的，我到底在做什么......,No... *Sigh*. It was wrong of me to push that on you just to make myself feel better. What the hell am I doing...?,"Нет... *Вздох*, я просто пытаюсь выплеснуть свою боль, обвиняя тебя... Что я творю...?"
 line-181,亚叶,该道歉的人是我。,I'm the one who should be sorry.,Это мне следует извиниться.
 line-187,塞弗林,......各位。,People.,...Дамы и господа.
-line-188,塞弗林,先容我道一句谢，感谢罗德岛救下了塔佳娜......,Let me start by offering my sincere thanks to Rhodes Island for saving Tatjana.,Позвольте сначала искренне поблагодарить «Родос Айленд» за спасение Татьяны.
-line-190,亚叶,......罗德岛，是救助感染者为己任的组织。,Rhodes Island is an organization dedicated to helping the Infected.,"...«Родос Айленд» — организация, ставящая своей целью помощь Инфицированным."
-line-191,亚叶,塞弗林·霍索恩，因为莱塔尼亚一直以来的举措的确让人松懈，但我依旧要问，要在我们正式开始行动之前质询你——,"Severin Hawthorn, Leithanien is known for its lenient treatment of the Infected. But I still have to ask, before we get down to business—","Северин Хоторн, Лейтания известна своим снисходительным отношением к Инфицированным, но прежде чем мы перейдем к делу, я все же должна спросить—"
+line-188,塞弗林,先容我道一句谢，感谢罗德岛救下了塔佳娜......,Let me start by offering my sincere thanks to Rhodes Island for saving Tatjana.,Позвольте сначала искренне поблагодарить «Родос» за спасение Татьяны.
+line-190,亚叶,......罗德岛，是救助感染者为己任的组织。,Rhodes Island is an organization dedicated to helping the Infected.,"...«Родос» — организация, ставящая своей целью помощь Инфицированным."
+line-191,亚叶,塞弗林·霍索恩，因为莱塔尼亚一直以来的举措的确让人松懈，但我依旧要问，要在我们正式开始行动之前质询你——,"Severin Hawthorn, Leithanien is known for its lenient treatment of the Infected. But I still have to ask, before we get down to business—","Северин Хоторн, Лейтания известна своим снисходительным отношением к Инфицированным, но прежде чем мы перейдем к делу, я всё же должна спросить—"
 line-192,亚叶,你是否能代表沃伦姆德，保证沃伦姆德没有在特殊情况下，对感染者采取了“额外措施”？,"On behalf of Wolumonde, can you guarantee that Wolumonde has not, in light of these exceptional circumstances, taken 'additional measures' against the Infected population?","Можете ли вы от лица Волумонда гарантировать, что в этих чрезвычайных обстоятельствах город не принимал «дополнительные меры» в отношении Инфицированного населения?"
-line-194,塞弗林,......铃兰小姐和你的调查应该可以佐证这一点。,The investigations you carried out with Miss Suzuran should have corroborated this.,...Мисс Сузуран и ваше расследование должны были подтвердить это.
+line-194,塞弗林,......铃兰小姐和你的调查应该可以佐证这一点。,The investigations you carried out with Miss Suzuran should have corroborated this.,...Мисс Судзуран и ваше расследование должны были подтвердить это.
 line-195,塞弗林,沃伦姆德绝无针对感染者的意思，也绝不会因此对救助感染者的安托医生怀恨在心。,"Wolumonde has in no way, at no point, targeted the Infected. Nor have we ever held ill will toward Dr. Atro, who aided the Infected.","Волумонд не преследовал Инфицированных. Мы также никогда не питали вражды к доктору Атро, за её помощь им."
 line-196,塞弗林,你能满意吗？,Are you satisfied?,Вы довольны?
 line-198,亚叶,......,......,...
@@ -114,7 +114,7 @@ line-214,亚叶,算上已经成功制伏的这些人，他们可能不过百来�
 line-216,塞弗林,对于平常的沃伦姆德而言，百来个暴徒不足为惧......,A hundred or so rioters wouldn't be able to terrorize Wolumonde under normal circumstances.,Сотня бунтовщиков в обычных обстоятельствах не смогла бы держать Волумонд в страхе.
 line-218,亚叶,关于宪兵的事情，我听说了一些有趣的传闻。,"As for the Gendarmerie, I've heard some interesting rumors.",Я слышала интересные слухи касательно жандармерии.
 line-220,塞弗林,——那也是我从军生涯中为数不多的荒诞决定，改变不了的事情能暂时搁置吗？,"That was one of the very few unfortunate decisions I've made in my military career. We can't do anything about it, so let's shelve it for now.","Это было одно из немногих неудачных решений, которые я принял за свою военную карьеру. Мы ничего не можем с этим поделать, так что давайте пока отложим это в сторону."
-line-222,断崖,容我打断一下，告诉我们传闻的那个俘虏，自称“整合运动”。,"Allow me to interject. I'd like to discuss that captive, who called himself 'Reunion.'","Позвольте прервать, пленный, рассказавший нам слухи, называет себя частью «Воссоединениея»."
+line-222,断崖,容我打断一下，告诉我们传闻的那个俘虏，自称“整合运动”。,"Allow me to interject. I'd like to discuss that captive, who called himself 'Reunion.'","Позвольте прервать, пленный, рассказавший нам слухи, называет себя частью «Воссоединения»."
 line-224,铃兰,欸？,Huh?,А?
 line-226,灰喉,......我们曾经接触过某个单独的整合运动成员，他和这些因为各种原因义愤填膺的市民，完全没有可比性。,"We have made contact with a certain lone member of the Reunion Movement, and he has very little in common with the outraged citizenry.","...Мы уже сталкивались с отдельным участником «Воссоединения», и у него очень мало общего с разгневанными горожанами."
 line-227,灰喉,他是个久经沙场的战士，如果他那样的家伙有一支小队，会很棘手。,"He's a battle-hardened warrior. And if he came with a squad, he could be a problem.","Это закалённый в боях воин. И если он пришёл с отрядом, он может стать проблемой."
@@ -133,7 +133,7 @@ line-261,亚叶,......如果他们真的是“整合运动”，我们不需要�
 line-263,断崖,......,......,...
 line-265,灰喉,......明白。但是亚叶干员，你应当留在这里治疗伤员。,"Roger that. However, Folinic, you should stay here and tend to the wounded.","Принято. Но тебе, Фолиник, лучше остаться здесь и позаботиться о раненых."
 line-267,亚叶,我要亲自——,I'd rather get in there my—,Я предпочту лично —
-line-269,灰喉,丽萨，铃兰干员并不是正式的医疗干员，只有你是。,"Lisa, Operator Suzuran, is not a fully accredited medic operator. Only you are.","Лиза, оператор Сузуран не аккредитованный медик, только ты являешься таковым."
+line-269,灰喉,丽萨，铃兰干员并不是正式的医疗干员，只有你是。,"Lisa, Operator Suzuran, is not a fully accredited medic operator. Only you are.","Лиза, оператор Судзуран не аккредитованный медик, только ты являешься таковым."
 line-271,灰喉,你应当优先保护无辜的民众，而不是优先击溃敌人。,You should prioritize protecting the innocent over defeating the enemy.,"Ты должна в первую очередь защищать невинных, а не громить врагов."
 line-273,亚叶,我......,I...,Я...
 line-275,铃兰,亚叶姐姐......你应该留在这里。,Miss Folinic... You should stay here.,Мисс Фолиник... Вам лучше остаться здесь.

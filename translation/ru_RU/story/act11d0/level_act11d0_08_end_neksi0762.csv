@@ -12,7 +12,7 @@ char-5,镇民,镇民,Townsfolk,Горожанин
 char-6,泥岩,泥岩,Mudrock,Мадрок
 char-7,萨卡兹战士,萨卡兹战士,Sarkaz Warrior,Воин-Сарказ
 char-8,岩石巨像,岩石巨像,Mudrock Colossus,Колосс Мадрок
-char-9,铃兰,铃兰,Suzuran,Сузуран
+char-9,铃兰,铃兰,Suzuran,Судзуран
 char-10,武装的感染者,武装的感染者,Armed Infected,Вооруженный Инфицированный
 char-11,叛乱的镇民,叛乱的镇民,Rebellious Townsfolk,Мятежный горожанин
 char-12,断崖,断崖,Ayerscarpe,Айерскарп
@@ -56,11 +56,11 @@ line-103,泥岩,你在恨谁......？你又想救谁？,Who is it you hate? Who 
 line-105,亚叶,......呃！又是那个法术——,Grr! Those Arts again!,Гр-р! Снова эти Искусства—
 line-110,岩石巨像,嘎啊啊啊啊——！,Gaaaaaaaah!,Гр-а-а-а-а—!
 line-113,铃兰,亚叶姐姐——！,Folinic!,Фолиник—!
-line-125,萨卡兹战士,减缓了泥岩的法术生效时间......真是奇异的技巧。,Delaying the time it takes for Mudrock's Arts to activate... what a strange ability.,Замедлила время применения Искусств Мадрок... Странная сппособность.
+line-125,萨卡兹战士,减缓了泥岩的法术生效时间......真是奇异的技巧。,Delaying the time it takes for Mudrock's Arts to activate... what a strange ability.,Замедлила время применения Искусств Мадрок... Странная способность.
 line-126,萨卡兹战士,不过，你还有余裕分心？,"But, do you really have the luxury to be getting distracted?",Но разве ты можешь позволить себе отвлекаться?
 line-132,铃兰,唔！放、放开我！,Hey! L-let go of me!,Мх! О-отпусти меня!
 line-134,萨卡兹战士,你应该庆幸，如果你再大个几岁，我会毫不犹豫地砍下你持杖的惯用手。,"You're lucky. If you were a few years older, I'd have already hacked off your dominant hand.","Тебе стоит радоваться, что ты ещё мала. Будь ты на пару лет старше, я бы уже отрубил тебе ведущую руку."
-line-136,亚叶,——铃兰！？,Suzuran?!,—Сузуран!?
+line-136,亚叶,——铃兰！？,Suzuran?!,—Судзуран!?
 line-138,泥岩,别想跑。,Don't try to run.,Не думай убежать.
 line-141,岩石巨像,嘎啊啊啊啊——！,GRAAAAAAAHHHH—!,ГР-А-А-А-А—!
 line-157,塞弗林,......你只是个医生，你不该背对敌人。,You're just a medic. Don't try to fight.,"...Ты всего лишь доктор, не следует поворачиваться спиной к врагу."
@@ -68,11 +68,11 @@ line-159,亚叶,塞弗林——！你还不能！,Severin! You can't!,Север
 line-161,泥岩,又一个......战士。,Another... warrior.,Ещё один... воин.
 line-163,塞弗林,......,......,...
 line-164,塞弗林,......真凶，已经被找到了。,We found the real murderer.,...Настоящий виновник уже найден.
-line-165,塞弗林,造成这一切的元凶！叛徒毕德曼！就在刚才，已经被罗德岛的干员们带回了议事厅！,The one behind everything! The traitor Biederman! Just moments ago brought to the Rathaus by the Rhodes Island operators!,"Тот, кто стоит за всем этим! Предатель Бидерман! Только что сотрудники «Родос Айленда» доставили его в ратушу!"
+line-165,塞弗林,造成这一切的元凶！叛徒毕德曼！就在刚才，已经被罗德岛的干员们带回了议事厅！,The one behind everything! The traitor Biederman! Just moments ago brought to the Rathaus by the Rhodes Island operators!,"Тот, кто стоит за всем этим! Предатель Бидерман! Только что сотрудники «Родоса» доставили его в ратушу!"
 line-167,武装的感染者,......,......,...
 line-169,叛乱的镇民,等等，毕德曼......毕德曼没死？那是怎么回事？,"Wait, Biederman... Biederman's still alive? What are you talking about?","постойте-ка, Бидерман... Бидерман не мертв? Как это понимать?"
 line-171,武装的感染者,不要听他胡言乱语！真凶是谁还重要吗！？,Don't listen to his bullshit! Does it even matter who the real murderer is?!,"Не слушайте его бред! Какая теперь разница, кто виноват!?"
-line-172,武装的感染者,我们要的是感染者不再被非感染者排挤，穷人不必为贵族卖命！冬灵人可以夺回自己的土地！,"What we're fighting for is the end marginalization of the Infected, and the end to the aristocracy's exploitation of the working class! Winterwisp will rightfully reclaim its land!","Нам нужно, чтобы незараженные перестали притеснять Инфицированных, чтобы бедняки не отдавали жизни ради аристократов! Чтобы Зимняя дымка смогла вернуть свои земли!"
+line-172,武装的感染者,我们要的是感染者不再被非感染者排挤，穷人不必为贵族卖命！冬灵人可以夺回自己的土地！,"What we're fighting for is the end marginalization of the Infected, and the end to the aristocracy's exploitation of the working class! Winterwisp will rightfully reclaim its land!","Нам нужно, чтобы незаражённые перестали притеснять Инфицированных, чтобы бедняки не отдавали жизни ради аристократов! Чтобы Зимняя дымка смогла вернуть свои земли!"
 line-173,武装的感染者,我们是整合运动——我们将开启新的时代——！,We are Reunion! A new era begins today!,Мы — «Воссоединение» — мы откроем новую эру—!
 line-177,泥岩,你看，塞弗林，这毫无用处......,"Look, Severin, it's useless...","Видишь, Северин, это бесполезно..."
 line-179,塞弗林,......那就杀了我，整合运动，我们痛痛快快打一场。,"Then kill me, Reunion. Let's have a good fight.",...Тогда убей меня. «Воссоединение». Сразимся как следует.
@@ -99,7 +99,7 @@ line-232,塞弗林,那就会有更多人死——！,I have to... so that others
 line-234,武装的感染者,喂！泥岩好像遇到麻烦了！赶紧去帮他！不要让他们喘息！,Hey! Mudrock's in trouble! Let's go help him! Don't let up!,"Эй! Кажется, у Мадрок проблемы! Скорее, идём на помощь! Не давайте им передышки!"
 line-235,武装的感染者,但、但他们连巨像都能打碎......这也太......,B-but they even broke the colossi...,Н-но они могут сокрушить даже колосса... Это же чересчур...
 line-241,断崖,......乖乖放弃吧。,Surrender.,...Смиритесь уже.
-line-242,断崖,连萨卡兹都失败了，你们还要靠什么战斗？,Sarkaz is lost. What do you have to fight for?,"Раз даже Сарказы потерпели неудачу, на что вы ещё рассчитываете?"
+line-242,断崖,连萨卡兹都失败了，你们还要靠什么战斗？,Sarkaz is lost. What do you have to fight for?,"Раз даже сарказы потерпели неудачу, на что вы ещё рассчитываете?"
 line-244,武装的感染者,——啧。,Hmph...,—Ц.
 line-246,断崖,如果只是乘机发泄不满的话......好啊，我奉陪。,"If you just need to vent your frustration, fine. I volunteer.","Если вам просто хочется выплеснуть недовольство... Ну что ж, я помогу."
 line-247,断崖,我们奉陪到底。,Until you're satisfied.,Пока не успокоитесь.
@@ -118,7 +118,7 @@ line-266,灰喉,因为他们没有选择共渡难关，也不愿意知晓真相�
 line-268,灰喉,塔佳娜小姐说的对，即使你牺牲自己，也是徒劳。,"Miss Tatjana is right. Even if you sacrifice yourself, it won't help anything.","Мисс Татьяна права: даже если вы пожертвуете собой, это будет тщетно."
 line-270,灰喉,不管背后的问题多么复杂，罗德岛的干员绝不会坐视感染者......毁掉一座城镇。,"No matter how complex the backstory here is, a Rhodes Island operator won't sit by while Infected rioters destroy a town.","Как бы сложна ни была проблема за всем этим, сотрудники Родоса никогда не будут смотреть, как Инфицированные... уничтожают город."
 line-272,亚叶,......一座安托想要保护的城镇。,A town Atro wanted to protect.,"...Город, который хотела защитить Атро."
-line-273,亚叶,罗德岛的行动小队将死守这处广场，这座议事厅大楼。,"A Rhodes Island op team will die defending this plaza, this town hall.","Оперативная группа «Родоса Айленда» будет стоять до конца обороняя эту площадь, эту ратушу."
+line-273,亚叶,罗德岛的行动小队将死守这处广场，这座议事厅大楼。,"A Rhodes Island op team will die defending this plaza, this town hall.","Оперативная группа «Родоса» будет стоять до конца, обороняя эту площадь, эту ратушу."
 line-274,亚叶,的确，也许这会造成更多的伤亡......,"Really, this might lead to so much more death...","Да, возможно, это приведет к ещё большим жертвам..."
 line-275,亚叶,但那是在这之后，在“你们”，和“我们”之后。,But that's after. After 'you' and after 'us.',"Но это будет потом, после «вас» и после «нас»."
 line-276,亚叶,只要我们还在，就必须抗争到最后一刻......为了让安托，瞑目。,"As long as we're still here, we'll fight to the end. So Atro can rest in peace.","Пока мы здесь, мы будем бороться до конца... Чтобы Атро могла обрести покой."
@@ -135,7 +135,7 @@ line-293,亚叶,告诉我啊，你们做了什么！？,Tell me. Tell me what yo
 line-295,泥岩,......,......,...
 line-297,灰喉,——我说过了，别动。,You were told not to move.,"—Я же сказала, не двигаться."
 line-298,灰喉,你的源石技艺已经漏洞百出，现在这个距离，即使只是我的弩箭也足够让你失去行动能力。,"Your Arts are so sloppy that at this distance, my crossbow is enough to incapacitate you.","Твои Искусства такие неряшливые, что на таком расстоянии хватит и моего арбалета, чтобы тебя обезвредить."
-line-300,泥岩,......罗德岛。,Rhodes Island...,...«Родос Айленд».
+line-300,泥岩,......罗德岛。,Rhodes Island...,...«Родос».
 line-301,泥岩,是什么导致了那场火灾，那场火灾又导致了什么？,What led to that fire? And what did that fire lead to?,"Что привело к тому пожару, и к чему тот пожар привел в итоге?"
 line-303,亚叶,......罪魁祸首，已经死了。,The mastermind is already dead.,...Зачинщик уже мертв.
 line-305,泥岩,......是吗。,Is he?,...Вот как.
@@ -161,11 +161,11 @@ line-346,萨卡兹战士,不要用这么过激的手段制止他们，至少刚�
 line-348,泥岩,我本来只想吓他们一下的......算了......,"I wanted to scare them, but... never mind...","У меня было намерение лишь немного припугнуть, но... Забудь..."
 line-350,萨卡兹战士,你也别老是把自己的源石技艺造物叫做朋友啊，瘆得慌。,And stop calling your Arts monsters 'friends.' It's creepy.,"Не называй свои создания Искусств «друзьями», жутковато как-то."
 line-352,泥岩,......你可以当没听见。别这么啰嗦。,You don't have to listen. Leave me alone.,"...Можешь притвориться, что не слышал. Не будь таким болтливым."
-line-353,泥岩,听着，撤退是我的判断。我没有命令你们所有人的能力，但是......,"I have decided to retreat. I can't force you all to listen, but...","Слушайте, решение отступить — мое. У меня нет власти приказывать всем вам, но..."
+line-353,泥岩,听着，撤退是我的判断。我没有命令你们所有人的能力，但是......,"I have decided to retreat. I can't force you all to listen, but...","Слушайте, решение отступить — моё. У меня нет власти приказывать всем вам, но..."
 line-354,泥岩,我会离开。愿意跟随我的人也会离开。,I am leaving. Those who follow me are also leaving.,"Я ухожу. Те, кто следуют за мной — тоже уйдут."
 line-355,泥岩,剩下的人......你们自求多福。,Those who stay... you're on your own.,Остальные... спасайтесь как знаете.
 line-356,泥岩,对了......你有火柴吗？,"By the way, do you have a match?",Кстати... спички есть?
-line-358,萨卡兹战士,如果没受潮的话，刚才那几个术师可真麻烦。,They might be wet. Those casters back there were a real pain.,Если не отсырели. Те заклинатели были настоящей занозой.
+line-358,萨卡兹战士,如果没受潮的话，刚才那几个术师可真麻烦。,They might be wet. Those casters back there were a real pain.,Если не отсырели. Те кастеры были настоящей занозой.
 line-360,泥岩,给那边的塞弗林长官，递个火。,Give a light to that Severin man.,Дай прикурить шульцу.
 line-361,泥岩,战败者......能活着退出战场，已是万幸，不要再磨蹭了。,Defeated warriors... are lucky to leave the battlefield alive. Don't dawdle.,"Побежденные... могут быть счастливы, что уходят с поля боя живыми. Не мешкайте."
 line-365,武装的感染者,嘁！那就不要管什么整合运动了！打下议事厅是迟早的事，这座城镇需要我们做主——！,Pfah! Forget about Reunion then! It's only a matter of time before we take the Rathaus. This town needs us!,"Тьфу! Тогда к чёрту «Воссоединение»! Мы захватим ратушу рано или поздно, этот город должен быть нашим—!"
@@ -175,7 +175,7 @@ line-369,塞弗林,注意左侧！他们来了！,They're coming! Eyes left!,В�
 line-371,铃兰,长官，躲在我身后。,Get behind me.,"Шульц, встаньте за меня."
 line-373,亚叶,......一群疯子，啧。,Ugh. Bunch of lunatics.,"...Кучка безумцев, тц."
 line-374,亚叶,绝对，不允许你们，践踏罗德岛保护的东西。,Rhodes Island is protecting this place. You have to go through us.,"Ни за что не позволю вам... топтать то, что защищает Родос."
-line-376,灰喉,他们在准备施法，准备防御，击破施术者——,They're going to use Arts. Prepare the defenses. Target the casters.,"Они готовятся применить Искусства, готовьте оборону, цельтесь в заклинателей—"
+line-376,灰喉,他们在准备施法，准备防御，击破施术者——,They're going to use Arts. Prepare the defenses. Target the casters.,"Они готовятся применить Искусства, готовьте оборону, цельтесь в кастеров—"
 line-389,萨卡兹战士,——,——,—
 line-391,武装的感染者,什、什么？挡下了我的源石技艺？！,Wh- what? They blocked my Arts?,Ч— что? Мои Искусства заблокировали?
 line-392,武装的感染者,你们为什么要来碍事——！,Why are you doing this?!,Зачем вы лезете не в своё дело—!
@@ -215,7 +215,7 @@ line-474,武装的感染者,......我、我才不管！那就让他去死吧！�
 line-483,萨卡兹战士,过去......我们帮助你们。因为那场火灾，我们都心怀愤懑。,In the past... we helped you. That fire unsettled us all.,"В прошлом... мы помогали вам. Из-за того пожара, мы все были преисполнены негодования."
 line-484,萨卡兹战士,我们认同你们，引导你们，我们追求的不是他们的死，而是我们的生。,"We joined you, we guided you, but not for the sake of their deaths. Only for the sake of our lives.","Мы присоединились к вам, направляли вас. но не ради их смерти. Лишь ради наших жизней."
 line-485,萨卡兹战士,很遗憾，现在，我们似乎不站在同一边了。,"Now, sadly, it looks like we're not on the same side.","Увы, но сейчас, похоже, мы не на одной стороне."
-line-486,萨卡兹战士,......杀害平民和罗德岛的战士，让我们心有忧虑。,"Killing innocent people, and Rhodes Island's warriors, that's not our way.",...Убийство невинных и воинов «Родос Айленда» — не наш путь.
+line-486,萨卡兹战士,......杀害平民和罗德岛的战士，让我们心有忧虑。,"Killing innocent people, and Rhodes Island's warriors, that's not our way.",...Убийство невинных и воинов «Родоса» — не наш путь.
 line-487,萨卡兹战士,但如果是对付不听命令的暴徒......我们何必手下留情？,"And if we're dealing with a bunch of rioters who don't follow orders, why show mercy?",Но если речь об усмирении непокорных смутьянов... с чего бы нам проявлять милосердие?
 line-488,萨卡兹战士,对付任何人，我们，萨卡兹，“魔族佬”，都绰绰有余。,"Us, the Sarkaz, the 'devils,' we're enough to take on anyone.","Чтобы справиться с кем угодно, нам, Сарказам, «демонам», сил хватит с избытком."
 line-489,萨卡兹战士,绰绰有余。,More than enough.,Более чем с избытком.

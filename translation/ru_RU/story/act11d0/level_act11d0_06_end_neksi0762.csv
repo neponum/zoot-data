@@ -13,7 +13,7 @@ char-6,亚叶,亚叶,Folinic,Фолиник
 char-7,断崖,断崖,Ayerscarpe,Айерскарп
 char-8,塔佳娜,塔佳娜,Tatjana,Татьяна
 char-9,镇民,镇民,Townsfolk,Горожанин
-char-10,铃兰,铃兰,Suzuran,Сузуран
+char-10,铃兰,铃兰,Suzuran,Судзуран
 char-11,被俘的感染者,被俘的感染者,Infected Captive,Пленный Инфицированный
 char-12,老爷爷,老爷爷,Old Man,Старик
 ,,,,
@@ -44,7 +44,7 @@ line-59,亚叶,......有什么发现吗？,What have you got?,...Есть как
 line-61,灰喉,据我们接触的整合运动所说，他们在火灾中丧生的感染者人数是“四名”。,"The number of Infected people who lost their lives in the fire was 'four,' according to the Reunion member we spoke to.","Согласно тому, что сказал нам участник Воссоединения, в пожаре погибло всего «четверо» Инфицированных."
 line-63,塞弗林,......我们有必要在意敌人的话吗？,Is there a reason we should care what the enemy has to say?,...Есть ли смысл обращать внимание на слова врага?
 line-65,灰喉,恕我直言，这完全有必要，“在意”和“信任”是两回事，双方存在误会的可能性很大。,"With all due respect, this does matter. 'Caring' what he says is different from 'trusting' it. We have a major risk of misunderstanding here.","С вашего позволения, смысл есть. «Обращать внимание» и «доверять» — это разные вещи. Велика вероятность недопонимания между сторонами."
-line-67,塞弗林,我依旧不觉得这能解决问题，我甚至觉得......就算揭开火灾的真相，也制止不了事情变得更坏。,I still don't think this will solve the problem. Uncovering the truth about the fire will not improve our situation.,"Я все ещё не думаю, что это решит проблему. Правда о пожаре не улучшит нашего положения."
+line-67,塞弗林,我依旧不觉得这能解决问题，我甚至觉得......就算揭开火灾的真相，也制止不了事情变得更坏。,I still don't think this will solve the problem. Uncovering the truth about the fire will not improve our situation.,"Я всё ещё не думаю, что это решит проблему. Правда о пожаре не улучшит нашего положения."
 line-69,亚叶,对我们而言，有意义。,It means a lot to me.,Для нас это имеет значение.
 line-71,塞弗林,......那也恕我直言，从中途开始，亚叶小姐，你的表现都显得有些过于主观了。,"Then, with all due respect, Miss Folinic, you've been letting your emotions pull you around too much.","...Тогда, с вашего позволения, замечу: с какого-то момента ваши действия, мисс Фолиник, стали выглядеть слишком субъективно."
 line-73,亚叶,但你必须——,But you must—,Но вы должны—
@@ -69,7 +69,7 @@ line-110,塞弗林,嗯，辛苦。,Yes. Thank you.,"Да, спасибо за р
 line-111,塞弗林,......真大声啊，外面的家伙们。,They're getting loud out there.,...Ну и шумные же они там снаружи.
 line-121,镇民,谁能忍受家园被破坏！,They think they can destroy our homes and get away with it?!,"Думают, можно разрушить наши дома и уйти безнаказанными?!"
 line-122,镇民,他们毁了我的店，还打伤了我的孩子！,"They trashed my shop, and beat my children!",Они разнесли мою лавку и ранили моего ребенка!
-line-123,镇民,那些该死的叛徒！忘恩负义！忘恩负义的叛徒！,Those damned traitors! Ingrates! After all we gave them!,"Проклятые предатели! Неблагодарные!  После всего, что мы им дали!"
+line-123,镇民,那些该死的叛徒！忘恩负义！忘恩负义的叛徒！,Those damned traitors! Ingrates! After all we gave them!,"Проклятые предатели! Неблагодарные! После всего, что мы им дали!"
 line-128,镇民,我们要战斗！,We have to fight back!,Мы должны сражаться!
 line-130,镇民,我们要战斗！我们要战斗！我们要战斗！,Fight back! Fight back! Fight back!,Мы должны сражаться! Мы должны сражаться! Мы должны сражаться!
 line-138,,我们要战斗！我们要战斗！我们要战斗！,Fight back! Fight back! Fight back!,Мы должны сражаться! Мы должны сражаться! Мы должны сражаться!
@@ -82,10 +82,10 @@ line-159,被俘的感染者,开什么玩笑——我可是莱塔尼亚人，受�
 line-161,铃兰,不能战斗！,No fighting!,Никаких драк!
 line-163,被俘的感染者,不是......不是战斗的问题，不能用源石技艺的话，我家的冰箱都用不了啊！？,"No, it's not about fighting. Without Arts, I can't even use my refrigerator!","Дело не... не в драках, если я не буду использовать Искусства, я даже холодильник дома включить не смогу!"
 line-165,铃兰,你就正常地通过装置使用，不要刺激体内源石，这样就可以避免感染恶化了！,"You just use it normally, through the device. Don't irritate the Originium in your body. That way, you don't worsen your infection!","Используйте устройства обычным способом, не провоцируйте Ориджиниум внутри организма, так можно избежать осложнений инфекции!"
-line-167,被俘的感染者,......当时贪便宜，用的是需要术师操作的二手便宜货......,...I cheaped out and bought a second-hand one that needs a caster to operate...,"...Я сэкономил и купил подержанный, а им может управлять только заклинатель..."
+line-167,被俘的感染者,......当时贪便宜，用的是需要术师操作的二手便宜货......,...I cheaped out and bought a second-hand one that needs a caster to operate...,"...Я сэкономил и купил подержанный, а им может управлять только кастер..."
 line-169,铃兰,不行！,No!,Нельзя!
 line-171,被俘的感染者,呃......你、你这个外来人又懂什么？我还能回到正常的生活吗！？我们要反抗的是——,"Y-you're an outsider! What do you know? Will I ever get to lead a normal life? With what we're fighting against, we—","Эх... ты, пришлая, что ты вообще понимаешь? Смогу ли я вернуться к нормальной жизни!? Мы должны сопротивляться тем—"
-line-173,铃兰,好了好了，你记住好好调养，避免恶化，还是很健康的。啊，但是切记不能随便施术！,"Okay, okay. Just remember to take care of yourself so you don't get worse. You're still pretty healthy. And no more using Arts!","Ладно-ладно, помните, что нужно поправлять здоровье, избегать осложнений, тогда вы будете вполне здоровы. А, и некаких применений Искусств!"
+line-173,铃兰,好了好了，你记住好好调养，避免恶化，还是很健康的。啊，但是切记不能随便施术！,"Okay, okay. Just remember to take care of yourself so you don't get worse. You're still pretty healthy. And no more using Arts!","Ладно-ладно, помните, что нужно поправлять здоровье, избегать осложнений, тогда вы будете вполне здоровы. А, и никаких применений Искусств!"
 line-175,被俘的感染者,反抗......反抗的是......哦，算了，和一个小孩子说什么......,We're fighting against... Never mind. What can I say to a child...?,"Мы должны сопротивляться... сопротивляться... ох, неважно, какой смысл разговаривать с ребёнком..."
 line-177,铃兰,那么下一个——,All right. Next up...,"Итак, следующий—"
 line-180,铃兰,啊......是个老爷爷？明明已经这么一把年纪了......,"Oh, an old man? What's he doing here at his age...?",А... дедушка? Что он здесь делает в его возрасте...?
